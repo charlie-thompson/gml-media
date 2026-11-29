@@ -92,3 +92,8 @@ P3112802dhpl OUcbnXepGk 2026-11-28  # capital gains at death / "your dad died do
 P3112802f4zA K2xTBhbAF8 2026-11-28  # companies always charged the most they could; buying power changed (bank 393), 99, 55s, banner A (TT 10:30, FB 16:00)
 P3112802eDOA OwQ3hD5v16 2026-11-28  # "you gotta have a law to prevent Standard Oil from decreasing the price by 90%" (bank 408), 85 backfill, 57s, funny 6: sarcastic close; contains 'everyone's screwed' (edit refused: clip outside source range) (FB 13:00, TT 16:00, IG 18:00)
 P3112802dskr CLLI4sce93 2026-11-28  # pay people the government says are not essential (bank 421), 99, 56s, 2025 shutdown context; banner edit refused (outside source range) so group B (TT 13:30, FB 19:00, IG 20:30)
+P31129038D2C hF72lsb2h4 2026-11-29  # income tax sold as "only for the super rich" (bank 411), 99, 51s, trimmed setup opener, banner A (FB 07:00, IG 12:00, TT 16:00)
+P3112902kXPR w9zFhx26et 2026-11-29  # Nate: grocery prices have nothing to do with enriching the CEO class (bank 242), 99, 49s, funny 5 (TT 08:00, FB 13:00, IG 18:00)
+P3112902g4do chFaTkdHGj 2026-11-29  # left offers free stuff; fix your own team (bank 202), 99, 55s, banner A (TT 10:30, FB 19:00)
+P3112902mIJZ ityMbNaM4Y 2026-11-29  # Nate: big automakers ask for regulations to block tiny cars (bank 253), 88 backfill, 53s (TT 13:30, FB 16:00)
+P3112903FFby c8WvBAyizD 2026-11-29  # can't sell cars online / regulation keeps garage startups out (bank 323), 99, 49s, banner A (TT 18:00, IG 20:30)

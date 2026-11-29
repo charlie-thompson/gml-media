@@ -274,3 +274,101 @@ P3112802elzL vWQtV6K4Nd  # rank 398: 22s
 P3112802esvO yJv4HI3VUh  # rank 424: 35s
 P3112802esvO 9SOLTNaRcD  # rank 424: 43s
 P3112802f4zA 2cXODh2tPq  # rank 393: opens mid-thought, overlaps K2xTBhbAF8
+P3112902eUOP BGqwLvrr2U  # rank 124: score 99 but opens on setup ('what I wanna circle back to the politicians...'); clip is 46.6s so trimming the opener drops it under 45s
+P3112902eUOP oUGoeAIjxD  # rank 124: 26s, off-moment (Milei)
+P3112902ebUE MhdjXNdkgR  # rank 135: score 71
+P3112902ebUE FZwnDc5syW  # rank 135: score 70, 44s
+P3112902ebUE Vvm08o3cap  # rank 135: score 60, 22s
+P3112902elze HD5B1TjyuA  # rank 151: score 99 but opens on a story setup (cancer anecdote); claim lands ~18s, trimming leaves <45s
+P3112902elze YqfR7Am5qz  # rank 151: 34s
+P3112902es1K GKSWCvsYLV  # rank 157: score 72
+P3112902es1K L9d2L3GRXv  # rank 157: score 70
+P3112902es1K fPOIgLLqg7  # rank 157: score 60
+P3112902f3bS 0VMTo7mjHM  # rank 177: NEAR-MISS score 99, 51s after trim (cut 'the craziest thing about that example is that'); still opens 'they are actually a perfect example of a monopoly because they were a government-granted monopoly' with 'they' (railroads) not named until ~14s. Full cut to 'They were literally...' gave 44.3s and was undone
+P3112902f3bS gAXkXfpJxg  # rank 177: 14s
+P3112902fCLl CvvU7ED30E  # rank 178: NEAR-MISS score 99, 49s; opens 'At the end of the day they still both want a very powerful state' but Republicans/Democrats aren't named until ~25s (context-less 'they')
+P3112902fCLl ZjxkV7dKcv  # rank 178: 43s
+P3112902fDAM TKU0NCQZFm  # rank 190: score 99 but opens on topic intro ('the data center thing has been a big controversy'); payoff only in last ~15s
+P3112902fDAM Q5CrvdkzQm  # rank 190: score 85; opens on fragment 'The same reason that'; trim refused (outside source range 1941000-2048000ms); calm explanatory ending
+P3112902fDAM t9LdACqs5NGb  # rank 190: duplicate (copy) of Q5CrvdkzQm, made to retry the trim; refused again for source range; unused
+P3112902fMNA Bov8hRIXpJ  # rank 195: score 78
+P3112902fMNA TUOYRINahj  # rank 195: score 70
+P3112902fMNA irrZ43H6ac  # rank 195: score 60
+P3112902fifQ AIjPL21YTN  # rank 200: score 78
+P3112902fifQ G1pmof98Mn  # rank 200: score 70
+P3112902fifQ zLxfxnjlSB  # rank 200: score 60
+P3112902g4do uebNwKcW3K  # rank 202: 37s
+P3112902kXPR duu7xToDZQ  # rank 242: duplicate moment of w9zFhx26et (score 85); opens on reference 'The reason I talk about the bias...'
+P3112902kY3Q yQpmUIqFJn  # rank 244: score 73
+P3112902kY3Q u9WT8d2iQj  # rank 244: score 70
+P3112902kY3Q bR6fzS5rWb  # rank 244: score 60
+P3112902mIJZ 4QZoDUx2hf  # rank 253: score 84, 15s
+P3112902mIJZ kb8YP7Az8y  # rank 253: score 71
+P3112902mIJZ cwFkixnjXa  # rank 253: score 66
+P3112902mPx0 TRej0U1oJ0  # rank 286: score 99 but opens 'They'll blame essentially what should be the Federal Reserve...' (context-less 'they'/'he', reacting to Jimmy Dore)
+P3112902mPx0 J3liGqYIoa  # rank 286: score 85; opens 'It's the one that has the power to extract' (reference), winds down; same moment as TRej0U1oJ0
+P3112902mXE9 9CQ9EkEony  # rank 290: score 80
+P3112902mXE9 iIMnLrMhTh  # rank 290: score 70
+P3112902mXE9 zTrxE6kHE4  # rank 290: score 60
+P3112902mgc4 26xHxqewpC  # rank 293: score 79
+P3112902mgc4 sHoGb2fa9a  # rank 293: score 70
+P3112902mgc4 zJpTrB0Qdl  # rank 293: score 60
+P3112902ruMs K34R6shJBe  # rank 299: score 77
+P3112902ruMs mODMLcoXdy  # rank 299: score 70
+P3112902ruMs jZjDvfPrF3  # rank 299: score 60
+P3112902s3Xh JhN3mjvdTx  # rank 305: score 99 but 29s
+P3112902s3Xh OBTK0PaCtV  # rank 305: 17s
+P3112902sEN1 3FWKI9ATq0  # rank 342: score 93 but 18s
+P3112902sEN1 UQKBauU2D4  # rank 342: score 84
+P3112902sEN1 7ZM7RrbAdN  # rank 342: score 71
+P3112902sEN1 qiaOYyaZI9  # rank 342: score 61
+P3112902sLIE PP9FaHE1QN  # rank 346: score 74
+P3112902sLIE 0oRq4V1nyH  # rank 346: score 70
+P3112902sLIE EyAf75f2dX  # rank 346: score 60
+P3112902sSAy rVUpgXE8qu  # rank 363: score 79
+P3112902sSAy kihbJVM7mV  # rank 363: score 70
+P3112902sSAy N8jLqp16XE  # rank 363: score 60
+P3112902sZgO gFUzhK38bB  # rank 436: score 99 but opens on filler ('God how... So, well') and rambles; no clean claim or ending
+P3112902sZgO 8TW4lKUPBv  # rank 436: 37s
+P3112902wgN0 3ynD7S84mf  # rank 344: score 80
+P3112902wgN0 Jj6POfg1Sh  # rank 344: score 70
+P3112902wgN0 wp1xagmyC2  # rank 344: score 60
+P3112902wn4V Epu5XF6SVJ  # rank 354: score 99 but mostly the host reading Feb 2026 Iran-attack poll numbers (stale timely); opens on a stat, not a claim; Opus repeats that line at the start
+P3112902wn4V vSJ76ifH4b  # rank 354: 24s
+P3112902wvn0 6KTQkH8tbI  # rank 388: score 99 but 43s
+P3112902wvn0 SnlcgiKCDO  # rank 388: 18s, mostly Bill Burr audio
+P3112902x4Hx PUNNBzGlRy  # rank 391: score 99 but opens on reference ('that is the problem that California is dealing with'); contains 'sucks'
+P3112902x4Hx 4Lqxnv7NzA  # rank 391: score 85, funny hotel-AC story, but opens on setup ('Because the amount that we paid...'); story starts ~12s, trimming leaves <45s
+P31129031mYf rgNO91dvkE  # rank 379: score 76
+P31129031mYf mJyazHWHJj  # rank 379: score 70
+P31129031mYf A7yCxBU2Cp  # rank 379: score 60
+P31129031twW cgBi2wwbPf  # rank 380: score 99 but 24s
+P31129031twW fvQjiw8hZ4  # rank 380: 30s
+P31129031urx fojP7n4uoa  # rank 397: score 75
+P31129031urx gz5YUyeVt3  # rank 397: score 70
+P31129031urx MU1LpykclC  # rank 397: score 60
+P311290323V4 TYUK2JoJbX  # rank 409: score 73
+P311290323V4 3XtXqx96ok  # rank 409: score 70
+P311290323V4 QaYKhWtIat  # rank 409: score 60
+P31129032DWO 7x6cIp5MqE  # rank 415: score 91 but opens on setup ('Because the Chinese government does have like this top-down approach...'); claim lands ~20s
+P31129032M67 kM4B3am7Lj  # rank 417: score 73
+P31129032M67 ufU2MbWYvo  # rank 417: score 70
+P31129032M67 2jjzfV5fi7  # rank 417: score 60
+P311290383Z0 S2x74burFR  # rank 362: score 77
+P311290383Z0 g2Htf90U4I  # rank 362: score 70
+P311290383Z0 yL0dZDLSUk  # rank 362: score 60
+P31129038D2C Jhyq4U3UQb  # rank 411: 22s
+P31129038Wzu iDR7kfWZjY  # rank 416: score 77
+P31129038Wzu uedy225wm5  # rank 416: score 70
+P31129038Wzu RhAzEfqwjn  # rank 416: score 60
+P3112903FFby HoNLrqFfvs  # rank 323: score 85, same moment as c8WvBAyizD (kept the 99); hook score 2
+P3112903FMDV rl7JD2eLQ2  # rank 337: score 78
+P3112903FMDV T7MBg79USK  # rank 337: score 70
+P3112903FMDV 5BdpkY8K1C  # rank 337: score 60
+P3112903FWF3 G3JcHRPt77  # rank 340: score 73
+P3112903FWF3 qE0TeE73rt  # rank 340: score 70
+P3112903FWF3 s5ccKPSS3h  # rank 340: score 60
+P3112903FdHV 3hg0PTt5Dc  # rank 358: score 85, same moment as 8949r50a3D (kept the 99); opens on setup ('I don't know if you remember this from Olive Garden...')
+P3112903Fjct sF8EK7UHw4  # rank 365: score 99 but 43s
+P3112903Fjct 1LfMnfLbFX  # rank 365: score 85; opens 'it doesn't fit under the 2001 AUMF' (context-less 'it'), Iran
+P3112903FdHV 8949r50a3D  # rank 358: eligible but held back 11-29, ends on "block full of poor people waiting for donuts" (tone risk)
