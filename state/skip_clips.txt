@@ -372,3 +372,37 @@ P3112903FdHV 3hg0PTt5Dc  # rank 358: score 85, same moment as 8949r50a3D (kept t
 P3112903Fjct sF8EK7UHw4  # rank 365: score 99 but 43s
 P3112903Fjct 1LfMnfLbFX  # rank 365: score 85; opens 'it doesn't fit under the 2001 AUMF' (context-less 'it'), Iran
 P3112903FdHV 8949r50a3D  # rank 358: eligible but held back 11-29, ends on "block full of poor people waiting for donuts" (tone risk)
+P3113002fcqg CVHiDeFwJF  # rank 583: score 99 but opens on setup ("important lesson... skip over the video"); hook line lands ~25s in
+P3113002fcqg H7lqAmnQk5  # rank 583: 18s
+P3113002eVFK m06yrtBv2V  # rank 511: 33s
+P3113002edMC jq1CTFs8Q7  # rank 566: 99 but opens on setup ("I could make a company..."), payoff at 40s
+P3113002edMC WeCTXne3mK  # rank 566: 17s
+P3113002ejD0 xlVWsNWChH  # ranks 543/544: score 71
+P3113002ejD0 g3rvvTdNEy  # ranks 543/544: score 70
+P3113002ejD0 MBPmvqfZI7  # ranks 543/544: score 60
+P3113002esGA p5nXP7w2Mw  # rank 481: dup of rKLw3nxYl5 (v2 re-cut used); range-limited, edits refused
+P3113002f1Gr sp2aLJDClh  # rank 488: score 79
+P3113002f1Gr XcClBOmWNR  # rank 488: score 70
+P3113002f1Gr zo4pWbsqUa  # rank 488: score 60
+P3113002f9qE 8ZeNgpJNUU  # rank 477: 94 but profanity ("dumbass")
+P3113002fGrd GPxPUCGoAs  # rank 605: 99 but 40s
+P3113002fGrd SeehARFR6s  # rank 605: 14s
+P3113002fOmg s8zQQJQNFq  # ranks 593/594: 99 but 44s
+P3113002fOmg AZ9C5Ynna3  # ranks 593/594: 85, opens "she put out this chart" (context-less, reading someone else's post)
+P3113002fOmg 4OEdt1yiG2  # ranks 593/594: score 84
+P3113002sfpf 6Opc1gtHb7  # rank 551: 94 but contains a slur
+P3113002spss oRRgMfBNLK  # rank 505: score 71
+P3113002sxOo tQDiHz24Eh  # rank 519: 92 but dated warrant-extension specifics, calm middle
+P3113002t9U4 YZg8oKdo1y  # rank 498: 99 but opens on topic intro ("certificate of need law explained simply")
+P3113002t9U4 n8LGQKp69z  # rank 498: 85, weak hook (3)
+P3113002tGYr X1v0hfkXm8  # rank 474: 99 but 44s
+P3113002tPWK 5E77tvD3RI  # rank 600: 99 but appears to be someone else's speech ("I said governments at all levels...") with no host reaction
+P31130034nIh qHVM9Q22lm  # rank 489: score 74
+P31130034w9P RytevnIwuO  # rank 599: score 79
+P311300359GR JZNTQKUsII  # rank 462: score 80
+P31130035H5h oISfu7WPDK  # rank 403: 99 but calm explainer, trails off ("so they will all agree with that")
+P31130035H5h ynMGfPyAO9  # rank 403: 85, Israel division talk (risk)
+P31130035N5F dBsmkQpBDO  # rank 579: 99 but opens on poll stats, payoff at the end
+P31130035VAg JbyLGGAIiX  # rank 536: 35s
+P31130035VAg jL6DInme8J  # rank 536: 85, hook 2, setup opener
+P31130035cgm SN4zUn6CDd  # rank 400: 91 but FBI/protest claims (unverified accusations risk)

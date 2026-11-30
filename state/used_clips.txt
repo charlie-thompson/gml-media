@@ -97,3 +97,8 @@ P3112902kXPR w9zFhx26et 2026-11-29  # Nate: grocery prices have nothing to do wi
 P3112902g4do chFaTkdHGj 2026-11-29  # left offers free stuff; fix your own team (bank 202), 99, 55s, banner A (TT 10:30, FB 19:00)
 P3112902mIJZ ityMbNaM4Y 2026-11-29  # Nate: big automakers ask for regulations to block tiny cars (bank 253), 88 backfill, 53s (TT 13:30, FB 16:00)
 P3112903FFby c8WvBAyizD 2026-11-29  # can't sell cars online / regulation keeps garage startups out (bank 323), 99, 49s, banner A (TT 18:00, IG 20:30)
+P311300358kl 7GniRWoI4e 2026-11-30  # have Republicans done anything to deserve your vote (bank 584), 94, 50s, banner B (FB 07:00, TT 16:00)
+P3113002fWOd qiI1Jm4OMU 2026-11-30  # we need more Thomas Massies, not less / I am a libertarian (bank 589), 92, 54s, banner B (TT 08:00, IG 12:00, FB 16:00)
+P3113002sfwo BWECPaC5qS 2026-11-30  # everyone loves big government when it works for them, heroin analogy (bank 546), 89 backfill, 56s, funny 7: absurd analogy, co-host plays along, banner A (TT 10:30, FB 13:00, IG 20:30)
+P3113002uUG2 rKLw3nxYl5 2026-11-30  # people replaced religion with government (bank 481, re-cut v2), 92, 50s after dropping 3.8s setup opener, banner A (TT 13:30, IG 18:00, FB 19:00)
+P31130034b1L yPKrlr5ilL 2026-11-30  # it's wrong even if it works perfectly (bank 549), 99, 46s, opens on context-less "these policies" so banner carries the hook, banner A (TT 18:00)
