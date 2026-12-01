@@ -21,3 +21,6 @@
 2026-11-30	P3113002uUG2/rKLw3nxYl5	A	MANY PEOPLE REPLACED RELIGION WITH GOVERNMENT	tiktok,ig,fb	TT 13:30, IG 18:00, FB 19:00
 2026-11-30	P31130034b1L/yPKrlr5ilL	A	IT'S WRONG EVEN IF IT WORKS PERFECTLY	tiktok	TT 18:00
 # 2026-11-30 note: groups were assigned before scheduling, so in first-post-time order the sequence is B,B,A,A,A instead of A,B,A,B,A (3 A / 2 B overall). Resume strict alternation next night.
+2026-12-01	P3112902f3bS/0VMTo7mjHM	A	RAILROAD MONOPOLIES WERE MADE BY GOVERNMENT	tiktok,fb,ig	TT 10:30, FB 13:00, IG 18:00
+2026-12-01	P3112902fCLl/CvvU7ED30E	B	default	ig,fb,tiktok	IG 12:00, FB 16:00, TT 18:00
+# 2026-12-01 note: 0VMTo7mjHM had no default overlay to remove (earlier trim); banner added cleanly. Order by first post time A,B. Next night starts with A.

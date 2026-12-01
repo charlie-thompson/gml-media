@@ -406,3 +406,17 @@ P31130035N5F dBsmkQpBDO  # rank 579: 99 but opens on poll stats, payoff at the e
 P31130035VAg JbyLGGAIiX  # rank 536: 35s
 P31130035VAg jL6DInme8J  # rank 536: 85, hook 2, setup opener
 P31130035cgm SN4zUn6CDd  # rank 400: 91 but FBI/protest claims (unverified accusations risk)
+P3120102cigN exZgffmM0m  # rank 627 plow: opens on setup ('Think about like the why...'), 'slaves' joke, 'sucks', 86
+P3120102cigN g6WmHm1ZUh  # rank 627: 84, 16s
+P3120102cigN cqXQajNuxs  # rank 627: 71
+P3120102cigN HeROVvsY9x  # rank 627: 60, off-moment (Comey/Hegseth)
+P3120102cpLz c3W0Yywx1u  # rank 628 flag: 89, good 'We disagree with Trump' opener but second half is a crude Schumer joke; trimming leaves <45s
+P3120102cpLz TPf1YF1daU  # rank 628: 84
+P3120102cpLz 1fJq9uDgIN  # rank 628: 71, 28s
+P3120102cpLz Bx2OO3bcGn  # rank 628: 61
+P3120102cwda 7UTJLO9PHx  # rank 656: 74
+P3120102cwda yCrGkuJ0ZN  # rank 656: 70
+P3120102cwda U67XI15OWx  # rank 656: 60
+P3120102d5ZQ kabzNJNILi  # rank 629: 74
+P3120102d5ZQ 5ZouuyQhHH  # rank 629: 70
+P3120102d5ZQ pi8gvZQOZo  # rank 629: 60, 40s, COVID
