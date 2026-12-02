@@ -420,3 +420,18 @@ P3120102cwda U67XI15OWx  # rank 656: 60
 P3120102d5ZQ kabzNJNILi  # rank 629: 74
 P3120102d5ZQ 5ZouuyQhHH  # rank 629: 70
 P3120102d5ZQ pi8gvZQOZo  # rank 629: 60, 40s, COVID
+P3120104Bgqa i0FxlNMR6U  # fresh ep: 94 but 147s, calm middle, 'sucks', quotes 'try Elon for treason'
+P3120104Bgqa y4xGxhOTqZ  # fresh ep: Uncommon Goods ad read
+P3120104Bgqa 3mL9XGAyoz  # fresh ep: Uncommon Goods ad read
+P3120104Bgqa r8RufWIrs2  # fresh ep: Uncommon Goods ad read
+P3120104Bgqa DLr8Bi2UOg  # fresh ep: 92 but 147s info explainer
+P3120104Bgqa TJIpgo3sUz  # fresh ep: 90, 80s info explainer (Trump accounts eligibility)
+P3120104Bgqa mPj5M7JOTy  # fresh ep: 99 but 39s
+P3120104Bgqa 9AUDGr1XUM  # fresh ep: 96 but 35s
+P3120104Bgqa nFQ3dpqCFR  # fresh ep: 90 but 34s
+P3120202e0pX hDda9BbeQO  # rank 707: 94 but opens on setup ('Now we're talking about other rent increases'), 2022 rent stats; trimming to the hook leaves <45s
+P3120202e0pX xMqkw5GEP7  # rank 707: 84
+P3120202drLA 49ujx6bVDv  # rank 678: 84, dup of ROBS4IaTZS
+P3120202e7Sl MasWUjuJWi  # rank 718: 84, dup of GqYq6UtBTD
+P3120202fwam LmWH8Yddpk  # rank 702: 75
+P3120202fwam cgRfDH8spz  # rank 702: 70

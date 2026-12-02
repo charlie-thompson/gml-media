@@ -24,3 +24,8 @@
 2026-12-01	P3112902f3bS/0VMTo7mjHM	A	RAILROAD MONOPOLIES WERE MADE BY GOVERNMENT	tiktok,fb,ig	TT 10:30, FB 13:00, IG 18:00
 2026-12-01	P3112902fCLl/CvvU7ED30E	B	default	ig,fb,tiktok	IG 12:00, FB 16:00, TT 18:00
 # 2026-12-01 note: 0VMTo7mjHM had no default overlay to remove (earlier trim); banner added cleanly. Order by first post time A,B. Next night starts with A.
+2026-12-02	P3120202e7Sl/GqYq6UtBTD	A	AMERICANS REMEMBER IRAQ. THEY WON'T BUY ANOTHER WAR	tiktok,fb	TT 08:00, FB 16:00
+2026-12-02	P3120202drLA/ROBS4IaTZS	B	default	tiktok,fb,ig	TT 10:30, FB 13:00, IG 18:00
+2026-12-02	P3120104Bgqa/PEMMdEx3hY	A	ELON SAYS EVERY KID GETS SPACEX SHARES	ig,tiktok,fb	IG 12:00, TT 18:00, FB 19:00
+2026-12-02	P3120104Bgqa/8AINEDuguN	B	default	tiktok,ig	TT 13:30, IG 20:30
+# 2026-12-02 note: order by first post time A,B,A,B. ROBS4IaTZS had no default overlay track (range-limited project); 8AINEDuguN keeps its default headline. Next night starts with A.
