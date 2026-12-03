@@ -29,3 +29,8 @@
 2026-12-02	P3120104Bgqa/PEMMdEx3hY	A	ELON SAYS EVERY KID GETS SPACEX SHARES	ig,tiktok,fb	IG 12:00, TT 18:00, FB 19:00
 2026-12-02	P3120104Bgqa/8AINEDuguN	B	default	tiktok,ig	TT 13:30, IG 20:30
 # 2026-12-02 note: order by first post time A,B,A,B. ROBS4IaTZS had no default overlay track (range-limited project); 8AINEDuguN keeps its default headline. Next night starts with A.
+2026-12-03	P3120222Bnac/2XzIzScFE5	A	OBAMACARE PROMISED $2,500 SAVINGS. PREMIUMS SOARED INSTEAD	fb,tiktok,ig	FB 07:00, TT 13:30, IG 18:00
+2026-12-03	P3120222Bnac/6g5kNjYWVH	B	default	tiktok,fb,ig	TT 08:00, FB 16:00, IG 20:30
+2026-12-03	P3120222Bnac/1Aj65TeYh4	A	WHAT WOULD YOU PAY TO SAVE YOUR CHILD?	tiktok,ig,fb	TT 10:30, IG 12:00, FB 13:00
+2026-12-03	P3120302fVpt/jj2QwWQSyz	B	default	tiktok,fb	TT 18:00, FB 19:00
+# 2026-12-03 note: order by first post time A,B,A,B. jj2QwWQSyz (range-limited project) has no default overlay track, so group B there means no headline at all. Next night starts with A.

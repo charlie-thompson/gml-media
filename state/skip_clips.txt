@@ -435,3 +435,10 @@ P3120202drLA 49ujx6bVDv  # rank 678: 84, dup of ROBS4IaTZS
 P3120202e7Sl MasWUjuJWi  # rank 718: 84, dup of GqYq6UtBTD
 P3120202fwam LmWH8Yddpk  # rank 702: 75
 P3120202fwam cgRfDH8spz  # rank 702: 70
+P3120222Bnac wgOFR8pJtW  # duplicate of 6g5kNjYWVH (short cut inside long)
+P3120222Bnac 5vrpU1wFHO  # overlaps mYadZDLYct/6g5kNjYWVH; opens on context-less "them"
+P3120222Bnac 6Awj0slyar  # opens on setup ("Most people I know go into healthcare")
+P3120222Bnac mYadZDLYct  # opens on setup ("What about your medical history"); funny Rob Lowe bit but hook fails
+P3120222Bnac QPwPxWCeq4  # 134s, opens mid-sentence, long calm middle on catastrophic plans
+P3120302f4fI W4Jd78uge3  # only another speaker's audio (Vietnam/Afghanistan rant), no host reaction, mild profanity
+P3120302fNq7 ENpH5IOmPI  # opens mid-sentence, trails off into filibuster setup
