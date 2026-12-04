@@ -442,3 +442,19 @@ P3120222Bnac mYadZDLYct  # opens on setup ("What about your medical history"); f
 P3120222Bnac QPwPxWCeq4  # 134s, opens mid-sentence, long calm middle on catastrophic plans
 P3120302f4fI W4Jd78uge3  # only another speaker's audio (Vietnam/Afghanistan rant), no host reaction, mild profanity
 P3120302fNq7 ENpH5IOmPI  # opens mid-sentence, trails off into filibuster setup
+P3120402ct1z Bs5JLX8mBi  # rank 453 range: 84, under 85
+P3120402ct1z CfoebCuY31  # 80
+P3120402ct1z S6hFnkbCA9  # 75
+P3120402ct1z kJR5mjXPof  # 71, 20s
+P3120402ct1z BAb7rppFpZ  # 70
+P3120402ct1z jEWHCiXfxo  # 60, leads into Milei WEF audio
+P3120402d3e7 AynYrNN9Et  # rank 440: 73, 44s
+P3120402d3e7 rKAkoqpKkz  # 70, 31s
+P3120402d3e7 eCnZ6hLIRp  # 60
+P3120402dAmq VoUAqbRFhd  # rank 473: 84, overlaps eJrZhaz8MR
+P3120402dAmq QhJFhuXadD  # 78, overlaps eJrZhaz8MR
+P3120402dAmq gWeoKPhzj9  # 71, 17s
+P3120402dAmq MXhSgF523o  # 69, 40s
+P3120402dIH7 fOZUZZ5InT  # rank 460: 84, 16s
+P3120402dIH7 8TM12DdsAw  # 71
+P3120402dIH7 jaWbgzdUp9  # 65, 27s
