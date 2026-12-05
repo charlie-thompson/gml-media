@@ -39,3 +39,9 @@
 2026-12-04	P3120402dAmq/eJrZhaz8MR	A	YOU PAY THE TARIFF, NOT OTHER COUNTRIES	ig,fb,tiktok	IG 12:00, FB 16:00, TT 18:00
 2026-12-04	P3120402dIH7/WmQCiaM9Qc	B	default	tiktok,fb,ig	TT 13:30, FB 19:00, IG 20:30
 # 2026-12-04 note: order by first post time A,B,A,B. All four are range-limited clips with no default overlay track, so group B means no headline at all. Next night starts with A.
+2026-12-05	P3112902mPx0/TRej0U1oJ0	A	IT'S NOT THE RICH. IT'S GOVERNMENT CONTROL.	tiktok,ig,fb	TT 08:00, IG 18:00, FB 19:30
+2026-12-05	P3120502f53G/b4zggdIumW	B	default	tiktok,ig,fb	TT 09:00, IG 12:00, FB 14:00
+2026-12-05	P3120502eaJq/yxnTu7qb3N	A	ROBERT REICH HATES NAME CALLING. CHECK HIS FEED.	fb,tiktok,ig	FB 10:00, TT 12:00, IG 20:30
+2026-12-05	P3120502ehRR/WbkwY927iU	B	default	tiktok	TT 10:30
+2026-12-05	P3120502exf8/5zKeEpC0wP	A	PUBLIC SIDEWALK. YOUR SHOVEL. OR A $500 FEE.	fb,tiktok	FB 16:30, TT 18:00
+# 2026-12-05 note: order by first post time A,B,A,B,A. All five have no default overlay track, so group B means no headline at all. Next night starts with B.

@@ -13,3 +13,7 @@ P3112522Bk3w 2026-11-26  # Dumbest Takes: Jensen Huang / Ron Paul / Amazon $5 (1
 P3112504BmyD 2026-11-26  # Why Medicare for All Might Be More Expensive (11-24). Used 2 trimmed copies (aW4fYzX2TlpZ of 7LSBdp49LK, RpuU3xg1iiip of NbBjno7M5n); JRkbNNJgPm dup of 7LSB; rest info-only/setup hooks or over 90s without a second hook
 P3120104Bgqa 2026-12-02  # Elon Musk SpaceX shares for kids / BEAD broadband (aired 11-30). Used PEMMdEx3hY and 8AINEDuguN; rest under 45s, ad reads, long explainers or under 85
 P3120222Bnac 2026-12-03  # How Obamacare Ruined Health Insurance (8ju1-pdx8bI, aired 12-02). Used 2XzIzScFE5 (trimmed to 45s), 1Aj65TeYh4 (trimmed to 60s), 6g5kNjYWVH (trimmed to 59s); rest skipped (dups, setup hooks) or outside top 10 by score; 4 bank rows added (2646-2649)
+P3120502eaJq 2026-12-05  # bank 808 range (h8cOFXYjKZ8, Reich DBOTW), Tucker prompt. Used yxnTu7qb3N; rest under 85 or 45s. Don't resubmit h8cOFXYjKZ8
+P3120502ehRR 2026-12-05  # bank 1396/1843 range (3SDp4_NxmnQ, SPGB), Tucker prompt. Used WbkwY927iU; 'cure diseases' line (1396) not cut as a usable clip. Don't resubmit 3SDp4_NxmnQ
+P3120502exf8 2026-12-05  # bank 1480/1939 range (6NMYR9ipiAE, Cedar Rapids snow). Used 5zKeEpC0wP. Don't resubmit
+P3120502f53G 2026-12-05  # bank 799/2036 range (kbAA0dIAb0c, gig economy). Used b4zggdIumW. Don't resubmit

@@ -116,3 +116,8 @@ P3120402ct1z tRouD2vXzi 2026-12-04  # bank 453: people hate the rich over fixed-
 P3120402ct1z 80pWFnRL2O 2026-12-04  # bank 451: 'the most dangerous form of greed... It's envy', 99, 54s, evergreen; funny 4: Cain/Abel mix-up at end (TT 10:30, FB 13:00, IG 18:00)
 P3120402dAmq eJrZhaz8MR 2026-12-04  # bank 473 (Chuck): 'we do not have the ability to just tax other countries', 94, 51s, evergreen (IG 12:00, FB 16:00, TT 18:00)
 P3120402dIH7 WmQCiaM9Qc 2026-12-04  # bank 460: 'Social Security is failing because it's a Ponzi scheme', 85 backfill, 52s, evergreen (TT 13:30, FB 19:00, IG 20:30)
+P3112902mPx0 TRej0U1oJ0 2026-12-05  # bank 286 near-miss reused (step 10b): 'It's not the rich... It's the one that has the power to extract', 99, 52s, standard; context-less 'they' opener carried by banner A (TT 08:00, IG 18:00, FB 19:30)
+P3120502f53G b4zggdIumW 2026-12-05  # bank 799 (Chuck): drove Uber/Lyft between music tours, 87 backfill, 48s, standard, personal story; group B, no headline (TT 09:00, IG 12:00, FB 14:00)
+P3120502eaJq yxnTu7qb3N 2026-12-05  # Robert Reich 'Uncle Bob' holiday video reaction (Tucker cut), 92, 53s after cutting 'I wanna punch him in the face...' line; funny 7: 'What facts?', apple pie sign-off; banner A (FB 10:00, TT 12:00, IG 20:30)
+P3120502ehRR WbkwY927iU 2026-12-05  # SPGB '99.999% of crime is capitalism' reaction (Tucker cut), 85 backfill, 47s after cutting 'knees on necks' line; funny 6; group B, no headline (TT 10:30)
+P3120502exf8 5zKeEpC0wP 2026-12-05  # bank 1480: Cedar Rapids $500 sidewalk snow fee, 'Sounds like forced labor', 88, 50s, standard (Jan 2024 clip, captions avoid calling it new); funny 6; banner A (FB 16:30, TT 18:00)

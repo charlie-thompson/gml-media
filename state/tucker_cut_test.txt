@@ -1,0 +1,6 @@
+# Tucker cut test (step 12): post date, clip_id, style (tucker or standard), networks, Metricool post times
+2026-12-05	P3120502eaJq/yxnTu7qb3N	tucker	fb,tiktok,ig	FB 10:00, TT 12:00, IG 20:30
+2026-12-05	P3120502ehRR/WbkwY927iU	tucker	tiktok	TT 10:30
+2026-12-05	P3112902mPx0/TRej0U1oJ0	standard	tiktok,ig,fb	TT 08:00, IG 18:00, FB 19:30
+2026-12-05	P3120502f53G/b4zggdIumW	standard	tiktok,ig,fb	TT 09:00, IG 12:00, FB 14:00
+2026-12-05	P3120502exf8/5zKeEpC0wP	standard	fb,tiktok	FB 16:30, TT 18:00
