@@ -17,3 +17,6 @@ P3120502eaJq 2026-12-05  # bank 808 range (h8cOFXYjKZ8, Reich DBOTW), Tucker pro
 P3120502ehRR 2026-12-05  # bank 1396/1843 range (3SDp4_NxmnQ, SPGB), Tucker prompt. Used WbkwY927iU; 'cure diseases' line (1396) not cut as a usable clip. Don't resubmit 3SDp4_NxmnQ
 P3120502exf8 2026-12-05  # bank 1480/1939 range (6NMYR9ipiAE, Cedar Rapids snow). Used 5zKeEpC0wP. Don't resubmit
 P3120502f53G 2026-12-05  # bank 799/2036 range (kbAA0dIAb0c, gig economy). Used b4zggdIumW. Don't resubmit
+P3120504BgFb 2026-12-06  # Sotomayor AR-15 'pulverize' DBOTW (rQKFEvZGVEM, aired 12-04). Used LCFxuhQhvt, 52WBpw4rHe, q0xXQ0peUO (Tucker), sdm347vgGj, hKxXGl0pje. Skipped xzqQKWOOqh/6MLl4AnBJG (LGBTQ church/NFL charity: private individuals, high risk), SpYqmGji3D (slave-owner claims), yUa5wEFHgS (mostly other people's audio), roPHfo6dgf (25s). Favorited CkHjI7eCLS (92) and 9B5bi8IJpD (91, mass shooting stats) are outside the top 10 by score (step 10h), not used. 3 bank rows added (2651-2653)
+P3120602dmcb 2026-12-06  # bank 547/548 range (XBWeMWoUJi8). Used TJBRAMOoR0; 22oyKnj2ue 84, rest under 85. Don't resubmit
+P3120602dr3F 2026-12-06  # bank 553/554 range (1cx2si3OUaA). Used Q2EuZkZtNU; 5OGcqlnAmF 92 opens mid-sentence; rest under 85 or 26s. Don't resubmit

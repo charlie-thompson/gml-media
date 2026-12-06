@@ -45,3 +45,11 @@
 2026-12-05	P3120502ehRR/WbkwY927iU	B	default	tiktok	TT 10:30
 2026-12-05	P3120502exf8/5zKeEpC0wP	A	PUBLIC SIDEWALK. YOUR SHOVEL. OR A $500 FEE.	fb,tiktok	FB 16:30, TT 18:00
 # 2026-12-05 note: order by first post time A,B,A,B,A. All five have no default overlay track, so group B means no headline at all. Next night starts with B.
+2026-12-06	P3120504BgFb/LCFxuhQhvt	A	SOTOMAYOR SAYS AR-15S PULVERIZE ANIMALS. WRONG.	fb,tiktok	FB 08:30, TT 20:00
+2026-12-06	P3120504BgFb/52WBpw4rHe	B	default	tiktok,fb	TT 10:00, FB 18:00
+2026-12-06	P3120504BgFb/sdm347vgGj	A	HEALTH CARE ISN'T A FREE MARKET. BY LAW.	tiktok,ig	TT 12:00, IG 20:30
+2026-12-06	P3120504BgFb/hKxXGl0pje	B	default	ig,tiktok	IG 12:00, TT 14:00
+2026-12-06	P3120602dr3F/Q2EuZkZtNU	A	WHAT WE NEED IS A GOVERNMENT SEARCH ENGINE.	fb,tiktok	FB 13:30, TT 18:00
+2026-12-06	P3120504BgFb/q0xXQ0peUO	B	default	tiktok,ig	TT 16:00, IG 18:00
+2026-12-06	P3120602dmcb/TJBRAMOoR0	A	YOUR LIFE SHOULDN'T DEPEND ON WHO WINS.	fb	FB 20:30
+# 2026-12-06 note: per step 8a, odd clips by first post time = A (A,B,A,B,A,B,A), restarting at A each night. sdm and hKx both first post at 12:00; sdm counted 3rd. Fresh-episode clips (P3120504BgFb) have a default 0-5s overlay, so group B there keeps a headline; Q2E and TJB (range-limited) had none.

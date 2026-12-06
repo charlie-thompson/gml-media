@@ -4,3 +4,10 @@
 2026-12-05	P3112902mPx0/TRej0U1oJ0	standard	tiktok,ig,fb	TT 08:00, IG 18:00, FB 19:30
 2026-12-05	P3120502f53G/b4zggdIumW	standard	tiktok,ig,fb	TT 09:00, IG 12:00, FB 14:00
 2026-12-05	P3120502exf8/5zKeEpC0wP	standard	fb,tiktok	FB 16:30, TT 18:00
+2026-12-06	P3120504BgFb/LCFxuhQhvt	tucker	fb,tiktok	FB 08:30, TT 20:00
+2026-12-06	P3120504BgFb/52WBpw4rHe	tucker	tiktok,fb	TT 10:00, FB 18:00
+2026-12-06	P3120504BgFb/q0xXQ0peUO	tucker	tiktok,ig	TT 16:00, IG 18:00
+2026-12-06	P3120504BgFb/sdm347vgGj	standard	tiktok,ig	TT 12:00, IG 20:30
+2026-12-06	P3120504BgFb/hKxXGl0pje	standard	ig,tiktok	IG 12:00, TT 14:00
+2026-12-06	P3120602dr3F/Q2EuZkZtNU	standard	fb,tiktok	FB 13:30, TT 18:00
+2026-12-06	P3120602dmcb/TJBRAMOoR0	standard	fb	FB 20:30
