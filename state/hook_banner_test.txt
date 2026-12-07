@@ -53,3 +53,9 @@
 2026-12-06	P3120504BgFb/q0xXQ0peUO	B	default	tiktok,ig	TT 16:00, IG 18:00
 2026-12-06	P3120602dmcb/TJBRAMOoR0	A	YOUR LIFE SHOULDN'T DEPEND ON WHO WINS.	fb	FB 20:30
 # 2026-12-06 note: per step 8a, odd clips by first post time = A (A,B,A,B,A,B,A), restarting at A each night. sdm and hKx both first post at 12:00; sdm counted 3rd. Fresh-episode clips (P3120504BgFb) have a default 0-5s overlay, so group B there keeps a headline; Q2E and TJB (range-limited) had none.
+2026-12-07	P3120702dI8b/l7KU0VCla8	A	FREE IRS TAX FILING. WHAT COULD GO WRONG?	tiktok,fb,ig	TT 10:00, FB 11:00, IG 19:00
+2026-12-07	P3120702dRMN/lWB88QWTxN	B	default	tiktok,fb,ig	TT 12:00, FB 13:00, IG 17:00
+2026-12-07	P3120702dW5G/c2XLVavW1n	A	SWEDEN DOESN'T EVEN HAVE A WEALTH TAX.	tiktok,fb,ig	TT 12-07 14:00, FB 12-08 09:00, IG 12-08 17:00
+2026-12-07	P3120602e2mB/BILUQ3WewK	B	default	tiktok,fb,ig	TT 12-07 16:00, FB 12-08 13:00, IG 12-08 13:00
+2026-12-07	P3120602dvOy/b4Bk7NrVox	A	YOU'RE NOT ALLOWED TO BUY A CHEAPER CAR.	tiktok,fb,ig	TT 12-07 18:00, FB 12-08 17:00, IG 12-08 19:00
+# 2026-12-07 note: order by first post time A,B,A,B,A (restarting at A). All five are range-limited clips with no default overlay track, so group B means no headline at all. Step 13 cross-posting puts some FB/IG posts on 12-08 (same exported file). Backfills VawrUgWuvS and OUcbnXepGk reuse their original 11-27/11-28 files and are not new test entries.

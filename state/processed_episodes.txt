@@ -20,3 +20,9 @@ P3120502f53G 2026-12-05  # bank 799/2036 range (kbAA0dIAb0c, gig economy). Used 
 P3120504BgFb 2026-12-06  # Sotomayor AR-15 'pulverize' DBOTW (rQKFEvZGVEM, aired 12-04). Used LCFxuhQhvt, 52WBpw4rHe, q0xXQ0peUO (Tucker), sdm347vgGj, hKxXGl0pje. Skipped xzqQKWOOqh/6MLl4AnBJG (LGBTQ church/NFL charity: private individuals, high risk), SpYqmGji3D (slave-owner claims), yUa5wEFHgS (mostly other people's audio), roPHfo6dgf (25s). Favorited CkHjI7eCLS (92) and 9B5bi8IJpD (91, mass shooting stats) are outside the top 10 by score (step 10h), not used. 3 bank rows added (2651-2653)
 P3120602dmcb 2026-12-06  # bank 547/548 range (XBWeMWoUJi8). Used TJBRAMOoR0; 22oyKnj2ue 84, rest under 85. Don't resubmit
 P3120602dr3F 2026-12-06  # bank 553/554 range (1cx2si3OUaA). Used Q2EuZkZtNU; 5OGcqlnAmF 92 opens mid-sentence; rest under 85 or 26s. Don't resubmit
+P3120602dvOy 2026-12-07  # bank 525/526 range (ftmNg85aZeI, chicken tax trucks). Used b4Bk7NrVox; rest under 85. Don't resubmit
+P3120602e2mB 2026-12-07  # bank 502 range (-K-tAxuOz9Y). Used BILUQ3WewK; dOUFdmripw 84/43s; rest under 85. Don't resubmit
+P3120702dI8b 2026-12-07  # bank 785-787 range (90tP6RdeqDU, Warren $140 tax filing), Tucker prompt. Used l7KU0VCla8; RGDtHwmzG8 setup hook; rest under 85. Don't resubmit
+P3120702dMpc 2026-12-07  # bank 779/780 range (KLYb1hp4JWQ, JD Vance/Friedman), Tucker prompt. 0 used (see skip_clips). Don't resubmit
+P3120702dRMN 2026-12-07  # bank 761-763 range (dk1BDZmOGWs, UBI). Used lWB88QWTxN; 7cTKnTRqb4 dup; rest under 85. Don't resubmit
+P3120702dW5G 2026-12-07  # bank 749-751 range (L4iolItpmRg, wealth tax meme/homelessness). Used c2XLVavW1n (trimmed); rest under 85. Don't resubmit

@@ -480,3 +480,9 @@ P3120504BgFb yUa5wEFHgS  # mostly the Warren-style ad's audio, thin host reactio
 P3120602dr3F 5OGcqlnAmF  # 92 but opens mid-sentence
 P3120602dr3F adRJ7a2Tk9  # 85, 26s
 P3120602dmcb 22oyKnj2ue  # 84
+P3120702dRMN 7cTKnTRqb4  # dup of second half of lWB88QWTxN
+P3120702dI8b RGDtHwmzG8  # opens on setup 'The funny part, there's 2 funny parts'
+P3120702dMpc YhVCwX9WcD  # mostly Milton Friedman/Donahue audio, little host reaction
+P3120702dMpc tZADIwpcl2  # opens mid-sentence; 'the people suck', 'who the hell'
+P3120602dvOy Ez3nDgOPVe  # 84, under 85
+P3120602e2mB dOUFdmripw  # 84 and 43s

@@ -11,3 +11,9 @@
 2026-12-06	P3120504BgFb/hKxXGl0pje	standard	ig,tiktok	IG 12:00, TT 14:00
 2026-12-06	P3120602dr3F/Q2EuZkZtNU	standard	fb,tiktok	FB 13:30, TT 18:00
 2026-12-06	P3120602dmcb/TJBRAMOoR0	standard	fb	FB 20:30
+2026-12-07	P3120702dI8b/l7KU0VCla8	tucker	tiktok,fb,ig	TT 10:00, FB 11:00, IG 19:00
+2026-12-07	P3120702dRMN/lWB88QWTxN	standard	tiktok,fb,ig	TT 12:00, FB 13:00, IG 17:00
+2026-12-07	P3120702dW5G/c2XLVavW1n	standard	tiktok,fb,ig	TT 12-07 14:00, FB 12-08 09:00, IG 12-08 17:00
+2026-12-07	P3120602e2mB/BILUQ3WewK	standard	tiktok,fb,ig	TT 12-07 16:00, FB 12-08 13:00, IG 12-08 13:00
+2026-12-07	P3120602dvOy/b4Bk7NrVox	standard	tiktok,fb,ig	TT 12-07 18:00, FB 12-08 17:00, IG 12-08 19:00
+# 2026-12-07 note: only 1 tucker of 5. Warren clip is a reaction to her statement shown on screen (read aloud, not played video). Second tucker project (P3120702dMpc, JD Vance range) gave none usable: top clip is mostly Milton Friedman/Donahue audio with little host reaction; the other opens mid-sentence with 'the people suck' and 'who the hell'.
