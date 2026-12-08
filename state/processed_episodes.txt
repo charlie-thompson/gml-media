@@ -26,3 +26,8 @@ P3120702dI8b 2026-12-07  # bank 785-787 range (90tP6RdeqDU, Warren $140 tax fili
 P3120702dMpc 2026-12-07  # bank 779/780 range (KLYb1hp4JWQ, JD Vance/Friedman), Tucker prompt. 0 used (see skip_clips). Don't resubmit
 P3120702dRMN 2026-12-07  # bank 761-763 range (dk1BDZmOGWs, UBI). Used lWB88QWTxN; 7cTKnTRqb4 dup; rest under 85. Don't resubmit
 P3120702dW5G 2026-12-07  # bank 749-751 range (L4iolItpmRg, wealth tax meme/homelessness). Used c2XLVavW1n (trimmed); rest under 85. Don't resubmit
+P3120801BxLe 2026-12-08  # fresh Auto Import ep zEljC6tp9sg (Jefferson/Madison/JD Vance wealth inequality). Used mE3iORfucl, 647pH9eN68 (both trimmed to 45-60s). fazp94SZew 93s opens on context-less 'that' and mixes Knowles' framing; 1RTH6RabsJ opens mid-quote; aLgIuDjxAq 44s; rest under 45s or outside top 10. Don't resubmit
+P3120802llgH 2026-12-08  # bank 789 range (-SNaneKHmA0, Ben Shapiro 'deserve'), Tucker prompt. 0 eligible (77/70/60). Don't resubmit
+P3120802lqsr 2026-12-08  # bank 806 range (9rVgyO9X1_4, De Blasio/Hannity), Tucker prompt. 0 eligible (91 is 32s; rest under 85). Don't resubmit
+P3120802lttz 2026-12-08  # bank 811 range (FcUKOkEmeOA, 'own their own bodies'). 0 eligible (92 is 27s; rest under 85). Don't resubmit
+P3120802lxZF 2026-12-08  # bank 801 range (OWgJ8r6Q8iY, property rights). Used d8DqlECZ6p (85). Rest under 85. Don't resubmit

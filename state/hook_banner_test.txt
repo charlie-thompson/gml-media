@@ -59,3 +59,7 @@
 2026-12-07	P3120602e2mB/BILUQ3WewK	B	default	tiktok,fb,ig	TT 12-07 16:00, FB 12-08 13:00, IG 12-08 13:00
 2026-12-07	P3120602dvOy/b4Bk7NrVox	A	YOU'RE NOT ALLOWED TO BUY A CHEAPER CAR.	tiktok,fb,ig	TT 12-07 18:00, FB 12-08 17:00, IG 12-08 19:00
 # 2026-12-07 note: order by first post time A,B,A,B,A (restarting at A). All five are range-limited clips with no default overlay track, so group B means no headline at all. Step 13 cross-posting puts some FB/IG posts on 12-08 (same exported file). Backfills VawrUgWuvS and OUcbnXepGk reuse their original 11-27/11-28 files and are not new test entries.
+2026-12-08	P3120801BxLe/mE3iORfucl	A	THE MIDDLE CLASS ISN'T SHRINKING. IT'S MOVING UP.	fb,tiktok,ig(trial)	FB 12-08 10:00, TT 12-08 18:00, IG trial 12-08 18:00
+2026-12-08	P3120801BxLe/647pH9eN68	B	default	tiktok,fb,ig	TT 12-08 12:00, FB 12-09 13:00, IG 12-09 18:00
+2026-12-08	P3120802lxZF/d8DqlECZ6p	A	GOVERNMENT'S ONE JOB: PROTECT YOUR PROPERTY.	tiktok,fb,ig	TT 12-08 14:00, FB 12-09 16:00, IG 12-10 12:00
+# 2026-12-08 note: order by first post time A,B,A. 647p is a fresh Auto Import clip with a default 0-5s headline, so group B keeps it. Backfills LCFxuhQhvt and 52WBpw4rHe reuse their 12-06 files and are not new test entries.

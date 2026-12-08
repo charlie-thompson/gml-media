@@ -135,3 +135,8 @@ P3120602e2mB BILUQ3WewK 2026-12-07  # bank 502 (reused, step 10b): government pr
 P3120602dvOy b4Bk7NrVox 2026-12-07  # bank 525/526 (reused, step 10b): you're not allowed to buy cheaper cars, 92, 48s; banner A (TT 12-07 18:00, FB 12-08 17:00, IG 12-08 19:00)
 P3112702mbwh VawrUgWuvS 2026-12-07  # step 13 backfill: Scandinavia taxes the middle class (FB 09:00, IG 13:00; TT 11-27)
 P3112802dhpl OUcbnXepGk 2026-12-07  # step 13 backfill: capital gains at death (FB 17:00; TT+IG 11-28)
+P3120801BxLe mE3iORfucl 2026-12-08  # fresh ep (zEljC6tp9sg): middle class isn't shrinking, it's moving up (1967-2025 income chart), 91, 57s after cutting opener/filler sections; banner A (FB 12-08 10:00, TT 12-08 18:00, IG TRIAL 12-08 18:00)
+P3120801BxLe 647pH9eN68 2026-12-08  # fresh ep: Carthage TN paid a gas station ~$30k for sausage biscuits / cronyism, not inequality, 97, 58s after cutting setup story start; funny 7; group B, default overlay (TT 12-08 12:00, FB 12-09 13:00, IG 12-09 18:00)
+P3120802lxZF d8DqlECZ6p 2026-12-08  # bank 801 range (OWgJ8r6Q8iY): government's job is protecting property rights, 85 backfill, 55s; banner A (TT 12-08 14:00, FB 12-09 16:00, IG 12-10 12:00)
+P3120504BgFb LCFxuhQhvt 2026-12-08  # step 13 backfill: Sotomayor AR-15 (IG 12-09 12:00; FB+TT 12-06, FB 4,343 views)
+P3120504BgFb 52WBpw4rHe 2026-12-08  # step 13 backfill: '2 cent' wealth tax ad (IG 12-09 20:30; FB+TT 12-06, FB 2,291 views)

@@ -17,3 +17,7 @@
 2026-12-07	P3120602e2mB/BILUQ3WewK	standard	tiktok,fb,ig	TT 12-07 16:00, FB 12-08 13:00, IG 12-08 13:00
 2026-12-07	P3120602dvOy/b4Bk7NrVox	standard	tiktok,fb,ig	TT 12-07 18:00, FB 12-08 17:00, IG 12-08 19:00
 # 2026-12-07 note: only 1 tucker of 5. Warren clip is a reaction to her statement shown on screen (read aloud, not played video). Second tucker project (P3120702dMpc, JD Vance range) gave none usable: top clip is mostly Milton Friedman/Donahue audio with little host reaction; the other opens mid-sentence with 'the people suck' and 'who the hell'.
+2026-12-08	P3120801BxLe/mE3iORfucl	standard	fb,tiktok,ig(trial)	FB 12-08 10:00, TT 12-08 18:00, IG trial 12-08 18:00
+2026-12-08	P3120801BxLe/647pH9eN68	standard	tiktok,fb,ig	TT 12-08 12:00, FB 12-09 13:00, IG 12-09 18:00
+2026-12-08	P3120802lxZF/d8DqlECZ6p	standard	tiktok,fb,ig	TT 12-08 14:00, FB 12-09 16:00, IG 12-10 12:00
+# 2026-12-08 note: no Tucker cut qualified. Tucker-prompt projects P3120802llgH (Ben Shapiro 'deserve to live where you grew up', -SNaneKHmA0) and P3120802lqsr (De Blasio/Hannity, 9rVgyO9X1_4) gave nothing usable (top 77 and 91@32s). Fresh ep's Vance speech + Chuck reaction (aLgIuDjxAq) is 44s, under the 45s floor, and the video can't be resubmitted (step 10c).

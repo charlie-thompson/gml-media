@@ -1,0 +1,9 @@
+# Step 14 Instagram trial reels: date, source, hook, Metricool post time (America/Chicago), then 'promoted <date>' or 'not promoted' after the 3-7 day check
+2026-12-08	feed winner DgS2_cmh81g (inheritance capital gains, 2,814 views)	It's insanity to make your family pay capital gains just because you passed something down.	08:00	# scheduled 12-07 18:20 by an earlier session
+2026-12-08	feed reel (AR-15s, OpusClip P3120504BgFb/q0xXQ0peUO, 2,719 views but under 3 days old when scheduled)	Millions of Americans own AR-15s. Almost all of them kill no one.	10:00	# scheduled 12-07 18:20 by an earlier session
+2026-12-08	feed winner Dfz9m8njfpw (firing employees isn't smaller government, 2,638 views)	Firing employees and hiring contractors isn't smaller government.	12:00	# scheduled 12-07 18:20 by an earlier session
+2026-12-08	feed winner Dfvcub9gkm6 (governor freezing electricity prices, 2,474 views)	A governor promising to freeze electricity prices on day one. What could go wrong?	15:00	# scheduled 12-07 18:20 by an earlier session
+2026-12-08	feed reel (Robert Reich, OpusClip P3120502eaJq/yxnTu7qb3N, 2,218 views)	Robert Reich hates name calling. Check his feed.	21:00	# scheduled 12-07 18:20 by an earlier session
+2026-12-08	OpusClip P3120801BxLe/mE3iORfucl (fresh)	The middle class isn't shrinking. It's moving up.	18:00	# added 12-07 nightly run
+2026-12-09	feed winner Social Security Ponzi scheme (DgjNgDmihZs, 2,092 views)	Social Security is failing because it's a Ponzi scheme.	09:00	# scheduled 12-07 18:20 by an earlier session
+2026-12-09	feed winner DgWEvdyxcKF (grocery prices and the CEO class, 2,066 views)	Grocery prices have nothing to do with enriching the CEO class.	11:00	# scheduled 12-07 18:20 by an earlier session
