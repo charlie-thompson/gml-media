@@ -32,6 +32,6 @@ P3120802lqsr 2026-12-08  # bank 806 range (9rVgyO9X1_4, De Blasio/Hannity), Tuck
 P3120802lttz 2026-12-08  # bank 811 range (FcUKOkEmeOA, 'own their own bodies'). 0 eligible (92 is 27s; rest under 85). Don't resubmit
 P3120802lxZF 2026-12-08  # bank 801 range (OWgJ8r6Q8iY, property rights). Used d8DqlECZ6p (85). Rest under 85. Don't resubmit
 P3120902dIEB 2026-12-09  # bank 818 range (BpBiV5vjfn8, corporate taxes), Tucker prompt. 0 eligible (80 home birth, 70, 60@28s). Don't resubmit
-P3120902dMIT 2026-12-09  # bank 814 range (B4wf9gxYoY0, emergency powers). Still QUEUED at run end: NEXT RUN REVIEW FIRST (reuse, step 10b). Don't resubmit
+P3120902dMIT 2026-12-09  # bank 814 range (B4wf9gxYoY0, emergency powers). 0 eligible (78/70/60). Don't resubmit
 P3120902dQHJ 2026-12-09  # bank 812 range (EjcsSDSVwt0, military in your city). 0 eligible (92 is 23s; rest under 85). Don't resubmit
 P3120902dUpe 2026-12-09  # bank 864 range (5mt8_8UPzz4, former presidents), Tucker prompt. 0 eligible (74/70/60). Don't resubmit
