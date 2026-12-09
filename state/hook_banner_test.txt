@@ -63,3 +63,4 @@
 2026-12-08	P3120801BxLe/647pH9eN68	B	default	tiktok,fb,ig	TT 12-08 12:00, FB 12-09 13:00, IG 12-09 18:00
 2026-12-08	P3120802lxZF/d8DqlECZ6p	A	GOVERNMENT'S ONE JOB: PROTECT YOUR PROPERTY.	tiktok,fb,ig	TT 12-08 14:00, FB 12-09 16:00, IG 12-10 12:00
 # 2026-12-08 note: order by first post time A,B,A. 647p is a fresh Auto Import clip with a default 0-5s headline, so group B keeps it. Backfills LCFxuhQhvt and 52WBpw4rHe reuse their 12-06 files and are not new test entries.
+# 2026-12-09 note: no new OpusClip clips scheduled tonight (all 3 finished projects gave nothing eligible; P3120902dMIT still queued), so no A/B entries. Backfills N98IVuRL2r and TJBRAMOoR0 and trial reels Q2EuZkZtNU, 5zKeEpC0wP, sdm347vgGj reuse their original files and are not new test entries. Next night restarts at A.
