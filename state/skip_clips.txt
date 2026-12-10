@@ -502,3 +502,20 @@ P3120602dr3F 5OGcqlnAmF  # 92 but opens mid-sentence, info-only Google talk
 P3120902dMIT LdEKZeIOGA  # 78
 P3120902dMIT rFJiFOgGit  # 70, 43s
 P3120902dMIT E9Wrt7C7NE  # 60, Ingraham audio
+P3121001BwP6 9plz8nQjnN  # 97 but opens mid-sentence 'go to the top .1%'; overlaps 5cp3pu0RQ1; says 'Jesus'
+P3121001BwP6 D0gFrClKTC  # 93, 47s, garbled opener 'It's like how is this, like is that you teach'; can't trim (would drop under 45s)
+P3121001BwP6 A2q6a9hDzR  # 81
+P3121001BwP6 jEdkCrJlGY  # Uncommon Goods ad read
+P3121001BwP6 Ft55cDQQNW  # 83, ad lead-in
+P3121002ct8V ltmRDYPvnr  # 80
+P3121002ct8V gYqNsStT9p  # 70, Epstein mention
+P3121002ct8V HjIjS6Npiu  # 60
+P3121002cpNu C2ELnzdvIy  # 84, 30s
+P3121002cpNu TowRtTlESd  # 71, 30s
+P3121002cpNu Ff0sWgBxgA  # 64, 28s
+P3121002clQa PhKL4fXMli  # 78
+P3121002clQa xKEb53hfGv  # 70
+P3121002clQa RjnzHYAb0B  # 60, Fuentes
+P3121002ciHb oE1IAA1kcg  # 84, 21s
+P3121002ciHb Cw6WqwfZWJ  # 71, Hamas
+P3121002ciHb VEztbrhsMk  # 68

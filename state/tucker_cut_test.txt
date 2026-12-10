@@ -22,3 +22,8 @@
 2026-12-08	P3120802lxZF/d8DqlECZ6p	standard	tiktok,fb,ig	TT 12-08 14:00, FB 12-09 16:00, IG 12-10 12:00
 # 2026-12-08 note: no Tucker cut qualified. Tucker-prompt projects P3120802llgH (Ben Shapiro 'deserve to live where you grew up', -SNaneKHmA0) and P3120802lqsr (De Blasio/Hannity, 9rVgyO9X1_4) gave nothing usable (top 77 and 91@32s). Fresh ep's Vance speech + Chuck reaction (aLgIuDjxAq) is 44s, under the 45s floor, and the video can't be resubmitted (step 10c).
 # 2026-12-09 note: no Tucker cut qualified. Tucker-prompt projects P3120902dIEB (AOC/corporate taxes, BpBiV5vjfn8) and P3120902dUpe (former presidents, 5mt8_8UPzz4) gave nothing at 85+ and 45s+. No new OpusClip clips scheduled, so no entries.
+2026-12-10	P3121001BwP6/dwpJwvXsRN	standard	tiktok,fb,ig(trial)	TT 12-10 08:00, FB 12-10 09:00, IG trial 12-10 13:30
+2026-12-10	P3121001BwP6/5cp3pu0RQ1	standard	tiktok,ig(trial),fb	TT 12-10 10:00, IG trial 12-10 10:30, FB 12-10 11:00
+2026-12-10	P3121002cpNu/QMr9jsxEoe	standard	tiktok,fb,ig(trial)	TT 12-10 12:00, FB 12-10 13:00, IG trial 12-10 16:30
+2026-12-10	P3121002ciHb/MJVTR6WU4e	standard	tiktok,fb,ig	TT 12-10 16:00, FB 12-11 07:00, IG 12-11 12:00
+# 2026-12-10 note: no Tucker cut qualified. Tucker-prompt projects P3121002clQa (military rebuild, Hptlp8_lXak) and P3121002ct8V (Massie team, McOhcVIVlKA) gave nothing at 85+ (top 78 and 80). Fresh ep's rally-footage clips (Kd0uDxD8MD 28s, jveVBQMjJK 23s, Rg74o9hdu2 21s) are all under 45s. 5cp3 discusses a viral video but doesn't play it.

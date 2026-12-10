@@ -64,3 +64,8 @@
 2026-12-08	P3120802lxZF/d8DqlECZ6p	A	GOVERNMENT'S ONE JOB: PROTECT YOUR PROPERTY.	tiktok,fb,ig	TT 12-08 14:00, FB 12-09 16:00, IG 12-10 12:00
 # 2026-12-08 note: order by first post time A,B,A. 647p is a fresh Auto Import clip with a default 0-5s headline, so group B keeps it. Backfills LCFxuhQhvt and 52WBpw4rHe reuse their 12-06 files and are not new test entries.
 # 2026-12-09 note: no new OpusClip clips scheduled tonight (all 3 finished projects gave nothing eligible; P3120902dMIT finished late with 78/70/60), so no A/B entries. Backfills N98IVuRL2r and TJBRAMOoR0 and trial reels Q2EuZkZtNU, 5zKeEpC0wP, sdm347vgGj reuse their original files and are not new test entries. Next night restarts at A.
+2026-12-10	P3121001BwP6/dwpJwvXsRN	A	ONE MAN'S ORDER STARVED 30 MILLION PEOPLE.	tiktok,fb,ig(trial)	TT 12-10 08:00, FB 12-10 09:00, IG trial 12-10 13:30
+2026-12-10	P3121001BwP6/5cp3pu0RQ1	B	default	tiktok,ig(trial),fb	TT 12-10 10:00, IG trial 12-10 10:30, FB 12-10 11:00
+2026-12-10	P3121002cpNu/QMr9jsxEoe	A	WE USE OUR TROOPS AS BAIT.	tiktok,fb,ig(trial)	TT 12-10 12:00, FB 12-10 13:00, IG trial 12-10 16:30
+2026-12-10	P3121002ciHb/MJVTR6WU4e	B	default	tiktok,fb,ig	TT 12-10 16:00, FB 12-11 07:00, IG 12-11 12:00
+# 2026-12-10 note: order by first post time A,B,A,B. 5cp3 is an Auto Import clip with a default 0-5s headline; MJVT is range-limited with no overlay track, so group B there means no headline. Backfills WbkwY927iU, GqYq6UtBTD and trial reels jj2QwWQSyz, l7KU0VCla8 reuse their original files and are not new test entries. Next night restarts at A.

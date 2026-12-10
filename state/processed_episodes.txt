@@ -35,3 +35,8 @@ P3120902dIEB 2026-12-09  # bank 818 range (BpBiV5vjfn8, corporate taxes), Tucker
 P3120902dMIT 2026-12-09  # bank 814 range (B4wf9gxYoY0, emergency powers). 0 eligible (78/70/60). Don't resubmit
 P3120902dQHJ 2026-12-09  # bank 812 range (EjcsSDSVwt0, military in your city). 0 eligible (92 is 23s; rest under 85). Don't resubmit
 P3120902dUpe 2026-12-09  # bank 864 range (5mt8_8UPzz4, former presidents), Tucker prompt. 0 eligible (74/70/60). Don't resubmit
+P3121001BwP6 2026-12-10  # fresh Auto Import ZxBrjiCExfs (Tax the rich, top .001%). Used 5cp3pu0RQ1 (trimmed), dwpJwvXsRN (banner A). Rest under 45s or skipped. Don't resubmit
+P3121002ciHb 2026-12-10  # bank 891 range (TfiQe9XMINs, eat the rich). Used MJVTR6WU4e (89). Rest under 85. Don't resubmit
+P3121002clQa 2026-12-10  # bank 892 range (Hptlp8_lXak, military rebuild), Tucker prompt. 0 eligible (78/70/60). Don't resubmit
+P3121002cpNu 2026-12-10  # bank 865 range (vcZTQ8ymFoE, home invasion/war powers). Used QMr9jsxEoe (86). Rest under 85. Don't resubmit
+P3121002ct8V 2026-12-10  # bank 861 range (McOhcVIVlKA, Massie team), Tucker prompt. 0 eligible (80/70/60). Don't resubmit
