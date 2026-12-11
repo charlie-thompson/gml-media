@@ -69,3 +69,5 @@
 2026-12-10	P3121002cpNu/QMr9jsxEoe	A	WE USE OUR TROOPS AS BAIT.	tiktok,fb,ig(trial)	TT 12-10 12:00, FB 12-10 13:00, IG trial 12-10 16:30
 2026-12-10	P3121002ciHb/MJVTR6WU4e	B	default	tiktok,fb,ig	TT 12-10 16:00, FB 12-11 07:00, IG 12-11 12:00
 # 2026-12-10 note: order by first post time A,B,A,B. 5cp3 is an Auto Import clip with a default 0-5s headline; MJVT is range-limited with no overlay track, so group B there means no headline. Backfills WbkwY927iU, GqYq6UtBTD and trial reels jj2QwWQSyz, l7KU0VCla8 reuse their original files and are not new test entries. Next night restarts at A.
+2026-12-11	P3121022C0lK/bYED8eD6Tn	A	WASHINGTON SPENT $30 TRILLION ON POVERTY. RESULTS?	tiktok,fb,ig	TT 12-11 10:00, FB 12-11 10:30, IG 12-11 18:00
+# 2026-12-11 note: only one new OpusClip clip scheduled (A). ckDA9vzvwt was meant to be the next clip but became unusable (range edit bug). Backfills c8WvBAyizD, 7GniRWoI4e and trial reels yPKr, chFa, ityM, AQBV, b4Bk reuse original files and are not new test entries. Next night restarts at A.

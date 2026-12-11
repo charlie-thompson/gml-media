@@ -519,3 +519,17 @@ P3121002clQa RjnzHYAb0B  # 60, Fuentes
 P3121002ciHb oE1IAA1kcg  # 84, 21s
 P3121002ciHb Cw6WqwfZWJ  # 71, Hamas
 P3121002ciHb VEztbrhsMk  # 68
+P3121022C0lK U3LJnwjiCG  # 93, 50s, mostly Kirk/other speakers' audio; host reaction cut off (step 5)
+P3121102adgM ckDA9vzvwt  # 99 Tucker cut (McDonald's manager) but range-limited: overlay edit refused, a 1.4s trim to fit range left it 44.5s and undo was refused. Restorable in web editor; could re-post if Charlie fixes it
+P3121102adgM YSpucYyrhp  # 85, garbled opener 'Those- terrible gr- Mm'
+P3121102alC7 wEidHaUpns  # 86, setup opener, ends on describing others' argument with no host payoff
+P3121102alC7 w4YsWMIATr  # 84, 33s
+P3121102alC7 wde6Yy5i8M  # 71
+P3121102alC7 LvYvcN4W5e  # 65, 18s
+P3121102ahPK BEZDLcTbbX  # 73, 24s
+P3121102ahPK I2DbXPCK2j  # 70, 25s
+P3121102ahPK 2JNd64u2Gc  # 60
+P3121102apDs 2x4YaU7FSw  # 77
+P3121102apDs PHycT0SCJw  # 70
+P3121102apDs wksiGGJmjL  # 60, 22s
+P3112802eeCK CvwUjnoJvT  # export is 42.6s, under the 45s floor: drop from backfill/trial lists

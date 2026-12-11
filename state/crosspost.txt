@@ -22,3 +22,10 @@
 2026-12-10	OpusClip P3120502ehRR/WbkwY927iU	FB Reel 12-10 17:00 (+Story 17:05), IG Reel 12-10 20:30 (+Story 20:35); TT already 12-05	backfill
 2026-12-10	OpusClip P3120202e7Sl/GqYq6UtBTD	IG Reel 12-10 18:00 (+Story 18:05); TT+FB already 12-02	backfill
 2026-12-10	OpusClip P3120302fVpt/jj2QwWQSyz	IG TRIAL REEL 12-10 08:00 (no Story); FB+TT already 12-03 (step 14b.3)
+2026-12-11	OpusClip P3121022C0lK/bYED8eD6Tn	TT 12-11 10:00, FB Reel 12-11 10:30 (+Story 10:35), IG Reel 12-11 18:00 (+Story 18:05)
+2026-12-11	OpusClip P3112903FFby/c8WvBAyizD	FB Reel 12-11 13:30 (+Story 13:35); TT+IG already 11-29/11-30 (IG 1,888 views)	backfill
+2026-12-11	OpusClip P311300358kl/7GniRWoI4e	IG Reel 12-11 20:30 (+Story 20:35); FB+TT already 11-30 (TT 496 views)	backfill
+2026-12-11	OpusClip P31130034b1L/yPKrlr5ilL	IG TRIAL REEL 12-11 08:00 (no Story); TT already 11-30, FB still missing (step 14b.3)
+2026-12-11	OpusClip P3112902g4do/chFaTkdHGj	IG TRIAL REEL 12-11 10:45 (no Story); FB+TT already 11-29 (step 14b.3)
+2026-12-11	OpusClip P3112902mIJZ/ityMbNaM4Y	IG TRIAL REEL 12-11 13:30 (no Story); FB+TT already 11-29 (step 14b.3)
+2026-12-11	OpusClip P3112702nN7b/AQBVCB3POn	IG TRIAL REEL 12-11 16:30 (no Story); FB+TT already 11-27 (step 14b.3)

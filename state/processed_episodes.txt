@@ -40,3 +40,8 @@ P3121002ciHb 2026-12-10  # bank 891 range (TfiQe9XMINs, eat the rich). Used MJVT
 P3121002clQa 2026-12-10  # bank 892 range (Hptlp8_lXak, military rebuild), Tucker prompt. 0 eligible (78/70/60). Don't resubmit
 P3121002cpNu 2026-12-10  # bank 865 range (vcZTQ8ymFoE, home invasion/war powers). Used QMr9jsxEoe (86). Rest under 85. Don't resubmit
 P3121002ct8V 2026-12-10  # bank 861 range (McOhcVIVlKA, Massie team), Tucker prompt. 0 eligible (80/70/60). Don't resubmit
+P3121022C0lK 2026-12-11  # fresh Auto Import fQFrB3TC9Pk (JD Vance 'conservative socialist'). Used bYED8eD6Tn (banner A). Top-10 others under 45s; U3LJnwjiCG mostly other speakers' audio. Don't resubmit
+P3121102adgM 2026-12-11  # bank 646 range (28zOEGNNKL0, McDonald's manager/min wage). ckDA9vzvwt 99 Tucker cut lost to range edit bug (44.5s); YSpucYyrhp garbled opener. Don't resubmit
+P3121102ahPK 2026-12-11  # bank 637 range (xFUSIpn_U_A, Carnegie/Rockefeller). 0 eligible (73/70/60). Don't resubmit
+P3121102alC7 2026-12-11  # bank 1190 range (VM51ItviUp8, Iran MAD), Tucker prompt. 0 eligible (86 setup opener, 84@33s). Don't resubmit
+P3121102apDs 2026-12-11  # bank 1238 range (z4IAMyu-npw, inflation law). 0 eligible (77/70/60). Don't resubmit
