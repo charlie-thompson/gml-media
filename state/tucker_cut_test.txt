@@ -29,3 +29,9 @@
 # 2026-12-10 note: no Tucker cut qualified. Tucker-prompt projects P3121002clQa (military rebuild, Hptlp8_lXak) and P3121002ct8V (Massie team, McOhcVIVlKA) gave nothing at 85+ (top 78 and 80). Fresh ep's rally-footage clips (Kd0uDxD8MD 28s, jveVBQMjJK 23s, Rg74o9hdu2 21s) are all under 45s. 5cp3 discusses a viral video but doesn't play it.
 2026-12-11	P3121022C0lK/bYED8eD6Tn	standard	tiktok,fb,ig	TT 12-11 10:00, FB 12-11 10:30, IG 12-11 18:00
 # 2026-12-11 note: no Tucker cut scheduled. Qualifying segment found: ckDA9vzvwt (news report on CA minimum wage + Chuck's McDonald's manager reaction, 99) but its range-limited project refused the on-screen hook edit and the trim needed to fit the range left it 44.5s (under 45s), so it fails steps 12c/7i. U3LJnwjiCG (Kirk clip) had no host reaction in the clip. P3121102alC7 (Iran) gave no reaction segment.
+2026-12-12	P3121201BqZM/tG0AQ8GXzl	tucker	tiktok,fb,ig	TT 12-12 10:30, FB 12-12 12:00, IG 12-12 18:00
+2026-12-12	P3121001BwP6/A2q6a9hDzR	standard	fb,ig,tiktok	FB 12-12 10:00, IG 12-12 12:00, TT 12-12 13:30
+2026-12-12	P3121201BqZM/HmyRCQMRgK	standard	fb,tiktok,ig	FB 12-12 14:00, TT 12-12 16:00, IG 12-12 20:30
+2026-12-12	P3121201BqZM/811wTC27WX	standard	ig(trial),tiktok	IG trial 12-12 07:30, TT 12-12 08:00
+2026-12-12	P3121211xbwx/bXWWE0Rnyv	standard	ig(trial),tiktok	IG trial 12-12 16:30, TT 12-12 18:00
+# 2026-12-12 note: 1 Tucker cut of 5 new clips. tG0A plays a Fox News street interview at a tax-the-rich rally, then Chuck reacts (played part under half). No other qualifying segment with 45-60s length; all 4 new projects used the standard prompt.

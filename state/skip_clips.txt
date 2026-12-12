@@ -533,3 +533,21 @@ P3121102apDs 2x4YaU7FSw  # 77
 P3121102apDs PHycT0SCJw  # 70
 P3121102apDs wksiGGJmjL  # 60, 22s
 P3112802eeCK CvwUjnoJvT  # export is 42.6s, under the 45s floor: drop from backfill/trial lists
+P3121211xVaz zXixZYiBIH  # 87, 45s: reads a White House graphic on screen (0D b); ends on wind-down
+P3121211xVaz wB1GFaa16b  # 84, 33s
+P3121211xVaz grOsvdUACy  # 71
+P3121211xVaz 2gcUAov9wF  # 66, 23s
+P3121211xSjc 6jQqI6fNqk  # 93 but 30s, Mexico tariff news
+P3121211xSjc R9EArneFIm  # 84
+P3121211xSjc ZX5qYx82Ep  # 78
+P3121211xSjc 3Mj1xrlGEd  # 71
+P3121211xSjc oXKEbdqL9t  # 63, 17s, other show's audio
+P3121211xYCx d5FgeGuy3Q  # 87 but 26s
+P3121211xYCx ZOK2x8TrXz  # 84
+P3121211xYCx Mv1ctTyZCH  # 71
+P3121211xYCx NcancdCmdh  # 68
+P3121211xbwx 36W28O6ozO  # 84
+P3121211xbwx uF1g5f9krI  # 78, 42s
+P3121211xbwx wM61AsPyGU  # 71
+P3121211xbwx eZWU9Cpv6A  # 68, 30s
+P3120504BgFb CkHjI7eCLS  # HEARTED but 81s and mostly Sotomayor footage; could not be cut cleanly to 60s (section slivers). Fix in editor if wanted

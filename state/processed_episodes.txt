@@ -45,3 +45,8 @@ P3121102adgM 2026-12-11  # bank 646 range (28zOEGNNKL0, McDonald's manager/min w
 P3121102ahPK 2026-12-11  # bank 637 range (xFUSIpn_U_A, Carnegie/Rockefeller). 0 eligible (73/70/60). Don't resubmit
 P3121102alC7 2026-12-11  # bank 1190 range (VM51ItviUp8, Iran MAD), Tucker prompt. 0 eligible (86 setup opener, 84@33s). Don't resubmit
 P3121102apDs 2026-12-11  # bank 1238 range (z4IAMyu-npw, inflation law). 0 eligible (77/70/60). Don't resubmit
+P3121201BqZM 2026-12-12  # fresh Auto Import _H6yMz4-APM (Mamdani/Musk DBOTW). Used tG0AQ8GXzl (Tucker), HmyRCQMRgK, 811wTC27WX. No hearts. Others in top 10 under 45s (lMRg 9s, rs9T 19s, JKbm 39s, GpFC 38s, 5XEr 30s, MQAj 23s) or 133s (9Mwx). Don't resubmit
+P3121211xSjc 2026-12-12  # bank 729 range (cq8peKi9goc, trade dumping). 0 eligible (93@30s, 84). Don't resubmit
+P3121211xVaz 2026-12-12  # bank 517 range (khtDSjgi6Ro, DOGE). 0 eligible (zXix reads WH graphic). Don't resubmit
+P3121211xYCx 2026-12-12  # bank 521 range (q0EalxhU8oA, regulators). 0 eligible (87@26s, 84). Don't resubmit
+P3121211xbwx 2026-12-12  # bank 767 range (5AAYmf2TBTs, inflation/housing). Used bXWWE0Rnyv (85). Don't resubmit

@@ -71,3 +71,9 @@
 # 2026-12-10 note: order by first post time A,B,A,B. 5cp3 is an Auto Import clip with a default 0-5s headline; MJVT is range-limited with no overlay track, so group B there means no headline. Backfills WbkwY927iU, GqYq6UtBTD and trial reels jj2QwWQSyz, l7KU0VCla8 reuse their original files and are not new test entries. Next night restarts at A.
 2026-12-11	P3121022C0lK/bYED8eD6Tn	A	WASHINGTON SPENT $30 TRILLION ON POVERTY. RESULTS?	tiktok,fb,ig	TT 12-11 10:00, FB 12-11 10:30, IG 12-11 18:00
 # 2026-12-11 note: only one new OpusClip clip scheduled (A). ckDA9vzvwt was meant to be the next clip but became unusable (range edit bug). Backfills c8WvBAyizD, 7GniRWoI4e and trial reels yPKr, chFa, ityM, AQBV, b4Bk reuse original files and are not new test entries. Next night restarts at A.
+2026-12-12	P3121201BqZM/811wTC27WX	A	IT'S NOT ABOUT TAXES. THEY HATE RICH PEOPLE.	ig(trial),tiktok	IG trial 12-12 07:30, TT 12-12 08:00
+2026-12-12	P3121001BwP6/A2q6a9hDzR	B	default	fb,ig,tiktok	FB 12-12 10:00, IG 12-12 12:00, TT 12-12 13:30
+2026-12-12	P3121201BqZM/tG0AQ8GXzl	A	THEY CAN'T NAME THE TAX THEY WANT	tiktok,fb,ig	TT 12-12 10:30, FB 12-12 12:00, IG 12-12 18:00
+2026-12-12	P3121201BqZM/HmyRCQMRgK	B	default	fb,tiktok,ig	FB 12-12 14:00, TT 12-12 16:00, IG 12-12 20:30
+2026-12-12	P3121211xbwx/bXWWE0Rnyv	A	HOMES COST 8X A SALARY. IT'S NOT GREED.	ig(trial),tiktok	IG trial 12-12 16:30, TT 12-12 18:00
+# 2026-12-12 note: order by first post time A,B,A,B,A. A2q6 (Auto Import, hearted) and HmyR keep their default 0-5s headline; bXWW is range-limited with no overlay track, banner add worked. Backfill yPKrlr5ilL and trial reels K2xTBhbAF8, 52WBpw4rHe reuse original files and are not new test entries. Next run restarts at A.
