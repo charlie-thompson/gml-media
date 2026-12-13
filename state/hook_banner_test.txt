@@ -77,3 +77,6 @@
 2026-12-12	P3121201BqZM/HmyRCQMRgK	B	default	fb,tiktok,ig	FB 12-12 14:00, TT 12-12 16:00, IG 12-12 20:30
 2026-12-12	P3121211xbwx/bXWWE0Rnyv	A	HOMES COST 8X A SALARY. IT'S NOT GREED.	ig(trial),tiktok	IG trial 12-12 16:30, TT 12-12 18:00
 # 2026-12-12 note: order by first post time A,B,A,B,A. A2q6 (Auto Import, hearted) and HmyR keep their default 0-5s headline; bXWW is range-limited with no overlay track, banner add worked. Backfill yPKrlr5ilL and trial reels K2xTBhbAF8, 52WBpw4rHe reuse original files and are not new test entries. Next run restarts at A.
+2026-12-13	P31213125x6J/fcFHJsC5zk	A	GOVERNMENTS KEEP TRYING TO IGNORE SUPPLY AND DEMAND	fb,tiktok,ig(trial)	FB 12-13 15:00, TT 12-13 16:00, IG trial 12-13 17:30
+2026-12-13	P312131267O3/yOT07Qi21s	B	default	tiktok,ig(trial)	TT 12-13 20:00, IG trial 12-13 22:00
+# 2026-12-13 note: 2 new clips, A then B. b.3 trials and promotions reuse original files and are not new test entries. Next run restarts at A.

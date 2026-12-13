@@ -50,3 +50,7 @@ P3121211xSjc 2026-12-12  # bank 729 range (cq8peKi9goc, trade dumping). 0 eligib
 P3121211xVaz 2026-12-12  # bank 517 range (khtDSjgi6Ro, DOGE). 0 eligible (zXix reads WH graphic). Don't resubmit
 P3121211xYCx 2026-12-12  # bank 521 range (q0EalxhU8oA, regulators). 0 eligible (87@26s, 84). Don't resubmit
 P3121211xbwx 2026-12-12  # bank 767 range (5AAYmf2TBTs, inflation/housing). Used bXWWE0Rnyv (85). Don't resubmit
+P31213125x6J 2026-12-13  # bank 454/455 range (doPlrKkbyvI, supply and demand). Used fcFHJsC5zk. Don't resubmit
+P312131262Oe 2026-12-13  # bank 703 range (fiahrns7tDQ, 90% tax rate). 0 eligible (85@42s, 84). Don't resubmit
+P312131267O3 2026-12-13  # bank 769 range (n88TRyu6MwA). Used yOT07Qi21s. Don't resubmit
+P31213126Ajw 2026-12-13  # bank 721 range (TS9LklK2msw). 0 eligible (93@38s, 84). Don't resubmit

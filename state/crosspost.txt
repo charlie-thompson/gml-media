@@ -39,3 +39,10 @@
 2026-12-13 Nate https://share.descript.com/view/P5wNHBXw0v9 fb 10:00, tiktok 10:00, ig 12:00
 2026-12-13 Nate https://share.descript.com/view/UMaI9UduBpM fb 12:00, tiktok 12:00, ig 15:00
 2026-12-13 Nate https://share.descript.com/view/3bLfgD9HYgj fb 18:00, tiktok 18:00, ig 18:30
+2026-12-13	OpusClip P31213125x6J/fcFHJsC5zk	FB Reel 15:00 (+Story 15:05), TT 16:00, IG TRIAL 17:30 (all three)
+2026-12-13	OpusClip P312131267O3/yOT07Qi21s	TT 20:00, IG TRIAL 22:00; FB skipped: fb cap
+2026-12-13	OpusClip P3112322Bm90/DedKU118AeoK	IG TRIAL 07:30 (no Story); TT+FB already 11-24 (now on all three)	backfill
+2026-12-13	OpusClip P3112102eW6P/xkmhsx3wUR	IG TRIAL 10:30 (no Story); FB+TT already 11-21 (now on all three)	backfill
+2026-12-13	OpusClip P3112502e2BS/AQlOq0yCwd	IG TRIAL 13:30 (no Story); TT+FB already 11-25 (now on all three)	backfill
+2026-12-13	OpusClip P3121001BwP6/5cp3pu0RQ1	IG feed Reel 20:00 (+Story) promoted from trial; TT+FB 12-10
+2026-12-13	OpusClip P3121001BwP6/dwpJwvXsRN	IG feed Reel 21:00 (+Story) promoted from trial; TT+FB 12-10

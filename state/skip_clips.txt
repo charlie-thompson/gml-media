@@ -551,3 +551,11 @@ P3121211xbwx uF1g5f9krI  # 78, 42s
 P3121211xbwx wM61AsPyGU  # 71
 P3121211xbwx eZWU9Cpv6A  # 68, 30s
 P3120504BgFb CkHjI7eCLS  # HEARTED but 81s and mostly Sotomayor footage; could not be cut cleanly to 60s (section slivers). Fix in editor if wanted
+P31213125x6J G1kLaFNJzk  # 75, dup of fcFHJsC5zk (same supply/demand moment)
+P31213125x6J zDnUmb6qC9  # 85 but 43s
+P31213125x6J qRtDkk0vVl  # 84
+P312131262Oe NZFwp0IryA  # 85 but 42s
+P312131262Oe yEw6r7kkEJ  # 84
+P312131267O3 d9rMJ2ueGn  # 84, 28s
+P31213126Ajw RqO3yxfMzv  # 93 but 38s
+P31213126Ajw MSK4gkFcln  # 84

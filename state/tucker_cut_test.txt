@@ -35,3 +35,6 @@
 2026-12-12	P3121201BqZM/811wTC27WX	standard	ig(trial),tiktok	IG trial 12-12 07:30, TT 12-12 08:00
 2026-12-12	P3121211xbwx/bXWWE0Rnyv	standard	ig(trial),tiktok	IG trial 12-12 16:30, TT 12-12 18:00
 # 2026-12-12 note: 1 Tucker cut of 5 new clips. tG0A plays a Fox News street interview at a tax-the-rich rally, then Chuck reacts (played part under half). No other qualifying segment with 45-60s length; all 4 new projects used the standard prompt.
+2026-12-13	P31213125x6J/fcFHJsC5zk	standard	fb,tiktok,ig(trial)	FB 12-13 15:00, TT 12-13 16:00, IG trial 12-13 17:30
+2026-12-13	P312131267O3/yOT07Qi21s	standard	tiktok,ig(trial)	TT 12-13 20:00, IG trial 12-13 22:00
+# 2026-12-13 note: 0 Tucker cuts. No usable clip and no unclipped Content Bank moment had a played-clip-plus-reaction segment; all 4 new projects used the standard prompt.
