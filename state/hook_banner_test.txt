@@ -80,3 +80,5 @@
 2026-12-13	P31213125x6J/fcFHJsC5zk	A	GOVERNMENTS KEEP TRYING TO IGNORE SUPPLY AND DEMAND	fb,tiktok,ig(trial)	FB 12-13 15:00, TT 12-13 16:00, IG trial 12-13 17:30
 2026-12-13	P312131267O3/yOT07Qi21s	B	default	tiktok,ig(trial)	TT 12-13 20:00, IG trial 12-13 22:00
 # 2026-12-13 note: 2 new clips, A then B. b.3 trials and promotions reuse original files and are not new test entries. Next run restarts at A.
+2026-12-14	P31214125aNw/zEOjCvQhv2	A	YOU CAN BUY THE COW. NOT THE STEAKS.	tiktok,fb,instagram	TT 18:00, FB 20:00, IG 20:30
+2026-12-14	P31214125VmU/Jg5dzbnsyE	B	default	tiktok,fb,instagram	TT 10:00, FB 14:00, IG 18:00

@@ -54,3 +54,8 @@ P31213125x6J 2026-12-13  # bank 454/455 range (doPlrKkbyvI, supply and demand). 
 P312131262Oe 2026-12-13  # bank 703 range (fiahrns7tDQ, 90% tax rate). 0 eligible (85@42s, 84). Don't resubmit
 P312131267O3 2026-12-13  # bank 769 range (n88TRyu6MwA). Used yOT07Qi21s. Don't resubmit
 P31213126Ajw 2026-12-13  # bank 721 range (TS9LklK2msw). 0 eligible (93@38s, 84). Don't resubmit
+P3121401C3Z9 2026-12-14  # Massie Warned Us (Farm Bill), T9b81qUxWs4, Auto Import. 0 eligible (STZtxM3Jcm reads Massie post on screen; rest under 85 or under 45s; $125M grants clip is a repeat). Don't resubmit
+P31214125OW7 2026-12-14  # bank 831 range (OeM4btYER_Y, data centers/water). 0 eligible (LuGva9LtVK reads headline). Don't resubmit
+P31214125REl 2026-12-14  # bank 1168 tucker range (VLCpuEsd2Pc, Amazon/SNAP). 0 eligible (86@32s, 84). Don't resubmit
+P31214125VmU 2026-12-14  # bank 1157 range (J7wacmXH8lA, Flock cameras). Used Jg5dzbnsyE. Don't resubmit
+P31214125aNw 2026-12-14  # bank 1182 range (Azo3HabM7kc, meat processing). Used zEOjCvQhv2. Don't resubmit

@@ -559,3 +559,10 @@ P312131262Oe yEw6r7kkEJ  # 84
 P312131267O3 d9rMJ2ueGn  # 84, 28s
 P31213126Ajw RqO3yxfMzv  # 93 but 38s
 P31213126Ajw MSK4gkFcln  # 84
+P3121401C3Z9 STZtxM3Jcm  # 85, 62s, host reads Massie's post on screen (0D b)
+P3121401C3Z9 SHnWRyAHBZ  # 92 but 32s, and $125M compliance grants already posted 12-13
+P31214125OW7 LuGva9LtVK  # 86, reads a headline on screen (0D b)
+P31214125REl 1tSMojx9Xo  # 84
+P3111701CWr4 U2llgjwqOf  # on-screen NASA slide (0D b)
+P3111602hWaw 1owHxWyF3m  # host reads a quote ('He says...') (0D b)
+P31122034fSt AnEet6oFef  # host reads a headline (0D b)
