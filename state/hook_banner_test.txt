@@ -82,3 +82,9 @@
 # 2026-12-13 note: 2 new clips, A then B. b.3 trials and promotions reuse original files and are not new test entries. Next run restarts at A.
 2026-12-14	P31214125aNw/zEOjCvQhv2	A	YOU CAN BUY THE COW. NOT THE STEAKS.	tiktok,fb,instagram	TT 18:00, FB 20:00, IG 20:30
 2026-12-14	P31214125VmU/Jg5dzbnsyE	B	default	tiktok,fb,instagram	TT 10:00, FB 14:00, IG 18:00
+2026-12-15	P3121422CAPS/GEsZAUBuiM	A	THE 62 WEEK STUDY LEAVES OUT YOUR PAY	tiktok,fb,instagram	TT 08:00, FB 10:00, IG 12:00
+2026-12-15	P3121422CAPS/3roG4xJhZO	B	default	ig(trial),tiktok	IG trial 07:30, TT 10:00
+2026-12-15	P3121422CAPS/DueeZvIl7A	A	A FEW SHARES WON'T SILENCE THE SOCIALISTS	instagram,fb,tiktok	IG 15:00, FB 16:00, TT 20:00
+2026-12-15	P3121422CAPS/R9tLpgLrhu	B	default	ig(trial),tiktok,fb	IG trial 10:30, TT 12:00, FB 22:00
+2026-12-15	P31215125hGd/ZSRyPv14sl	A	NO LIBERTY UNTIL PEOPLE ACTUALLY WANT IT	ig(trial),tiktok	IG trial 13:30, TT 15:00
+# 2026-12-15 note: alternated in scheduling order (GEsZ, 3roG, DueeZ, R9tL, ZSRy). GEsZ had a 0-5s auto headline, removed before the banner; DueeZ and ZSRy had no overlay; 3roG and R9tL keep their defaults. Homes promotion reuses the 12-12 file (already logged A). Next run starts at B.

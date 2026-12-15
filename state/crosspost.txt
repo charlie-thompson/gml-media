@@ -53,3 +53,9 @@
 2026-12-14	OpusClip P3111902fRs7/5Q0u6uRzj4	IG TRIAL 11:00 (no Story); TT+FB already 11-20 (now on all three)
 2026-12-14	OpusClip P3112322Bm90/zY80UcuV0JOh	IG TRIAL 14:00 (no Story); FB+TT already 11-24 (now on all three)
 2026-12-14	OpusClip P3112504BmyD/aW4fYzX2TlpZ	IG TRIAL 16:00 (no Story); FB+TT already 11-26 (now on all three)
+2026-12-15	OpusClip P3121422CAPS/GEsZAUBuiM	TT 08:00, FB Reel 10:00 (+Story 10:05), IG Reel 12:00 (+Story 12:05) (all three)
+2026-12-15	OpusClip P3121422CAPS/3roG4xJhZO	IG TRIAL 07:30 (no Story), TT 10:00; FB skipped: fb cap
+2026-12-15	OpusClip P3121422CAPS/R9tLpgLrhu	IG TRIAL 10:30 (no Story), TT 12:00, FB Reel 22:00 (+Story 22:05) (all three)
+2026-12-15	OpusClip P3121422CAPS/DueeZvIl7A	IG Reel 15:00 (+Story 15:05), FB Reel 16:00 (+Story 16:05), TT 20:00 (all three)
+2026-12-15	OpusClip P31215125hGd/ZSRyPv14sl	IG TRIAL 13:30 (no Story), TT 15:00; FB skipped: fb cap
+2026-12-15	OpusClip P3121211xbwx/bXWWE0Rnyv	IG feed Reel 20:30 (+Story 20:35) promoted from trial (12-12 trial 2,489 views); TT 12-12; FB never (6h spacing/cap)

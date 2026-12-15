@@ -40,3 +40,9 @@
 # 2026-12-13 note: 0 Tucker cuts. No usable clip and no unclipped Content Bank moment had a played-clip-plus-reaction segment; all 4 new projects used the standard prompt.
 2026-12-14	P31214125aNw/zEOjCvQhv2	standard	tiktok,fb,instagram	TT 18:00, FB 20:00, IG 20:30
 2026-12-14	P31214125VmU/Jg5dzbnsyE	standard	tiktok,fb,instagram	TT 10:00, FB 14:00, IG 18:00
+2026-12-15	P3121422CAPS/GEsZAUBuiM	tucker	tiktok,fb,instagram	TT 08:00, FB 10:00, IG 12:00
+2026-12-15	P3121422CAPS/3roG4xJhZO	standard	ig(trial),tiktok	IG trial 07:30, TT 10:00
+2026-12-15	P3121422CAPS/DueeZvIl7A	standard	instagram,fb,tiktok	IG 15:00, FB 16:00, TT 20:00
+2026-12-15	P3121422CAPS/R9tLpgLrhu	standard	ig(trial),tiktok,fb	IG trial 10:30, TT 12:00, FB 22:00
+2026-12-15	P31215125hGd/ZSRyPv14sl	standard	ig(trial),tiktok	IG trial 13:30, TT 15:00
+# 2026-12-15 note: 1 Tucker cut of 5. GEsZ opens on the played JD Vance speech clip (40 weeks vs 60+ weeks of pay), then Nate/Chuck take the study apart (played part well under half). All 4 new projects used the standard prompt; no other qualifying played-clip segment at 45-60s.

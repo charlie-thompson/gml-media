@@ -59,3 +59,8 @@ P31214125OW7 2026-12-14  # bank 831 range (OeM4btYER_Y, data centers/water). 0 e
 P31214125REl 2026-12-14  # bank 1168 tucker range (VLCpuEsd2Pc, Amazon/SNAP). 0 eligible (86@32s, 84). Don't resubmit
 P31214125VmU 2026-12-14  # bank 1157 range (J7wacmXH8lA, Flock cameras). Used Jg5dzbnsyE. Don't resubmit
 P31214125aNw 2026-12-14  # bank 1182 range (Azo3HabM7kc, meat processing). Used zEOjCvQhv2. Don't resubmit
+P3121422CAPS 2026-12-15  # Vance middle-class math, cY10M-KdIVI, Auto Import. 9 hearted (reviewed): used GEsZ, 3roG, DueeZ, R9tL. Hearted skipped: 2kAi 44s, whOe 42s, 0VQN 29s (too short); i5ax 126s and thZi 110s (too long, and same inflation/spending point as the 12-04 IG carousel). Don't resubmit
+P31215125WmV 2026-12-15  # bank 37 range (AeLZvu0rMms, rent control). 0 eligible (93@29s, 84, 71, 68). Don't resubmit
+P31215125b64 2026-12-15  # bank 124 range (aIRXZxcigBE). 0 eligible (76, 70, 60). Don't resubmit
+P31215125eJH 2026-12-15  # bank 340 range (aY4J83zq4ew, min wage Alabama). 0 eligible (74, 70, 60). Don't resubmit
+P31215125hGd 2026-12-15  # bank 590 range (d0vPXrtFXWM, NAP first date). Used ZSRyPv14sl. Don't resubmit
