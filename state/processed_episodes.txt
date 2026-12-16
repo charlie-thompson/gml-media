@@ -64,3 +64,7 @@ P31215125WmV 2026-12-15  # bank 37 range (AeLZvu0rMms, rent control). 0 eligible
 P31215125b64 2026-12-15  # bank 124 range (aIRXZxcigBE). 0 eligible (76, 70, 60). Don't resubmit
 P31215125eJH 2026-12-15  # bank 340 range (aY4J83zq4ew, min wage Alabama). 0 eligible (74, 70, 60). Don't resubmit
 P31215125hGd 2026-12-15  # bank 590 range (d0vPXrtFXWM, NAP first date). Used ZSRyPv14sl. Don't resubmit
+P31216125rPO 2026-12-16  # bank 2406 range (mNCZitWpu_U, Spike Cohen ep, Chuck's conservative-to-libertarian story). 0 eligible (80, 70, 60). Don't resubmit
+P31216125uMD 2026-12-16  # bank 2408 range (OhKWtxlRgKg, walking away is a vote). 0 eligible (78, 70, 60). Don't resubmit
+P31216125xYJ 2026-12-16  # bank 2428 range (yESfcx-HROE, Milei/200% inflation). 0 eligible (79@21s, 70, 60). Don't resubmit
+P312161262vQ 2026-12-16  # bank 2445 range (rcAJ_ahllPk, 2024 debate commentary). 0 eligible (84, 75@24s). Don't resubmit

@@ -188,3 +188,8 @@ P3121422CAPS 3roG4xJhZO 2026-12-15  # hearted; pensions aren't ownership, trimme
 P3121422CAPS DueeZvIl7A 2026-12-15  # hearted; a few shares won't satisfy socialists, 53s
 P3121422CAPS R9tLpgLrhu 2026-12-15  # hearted; stock ownership 31.6% (1989) to 56% (2025), trimmed 73s->59s
 P31215125hGd ZSRyPv14sl 2026-12-15  # bank rank 590 range; no liberty until people want it, 52s
+P3121422CAPS EzmOPwDANO 2026-12-16  # HEARTED (new heart): Trump wants rate cuts with inflation at 3.7%, $2T debt has to be sold, 80, 54s, standard; group B default (FB 10:00, TT 10:00, IG 12:00)
+P31215125hGd ZSRyPv14sl 2026-12-16  # step 13 backfill: FB Reel 19:30 (IG trial + TT 12-15)
+P3112322Bm90 DedKU118AeoK 2026-12-16  # step 14d PROMOTED: IG feed Reel 18:00 + Story (trial 12-13: 2,213 views, 1,813 reach, 6 shares)
+P312131267O3 yOT07Qi21s 2026-12-16  # step 14b.3 trial reel (IG trial 07:30; TT 12-13; the 12-13 IG trial failed with an internal server error and never went live)
+P3120602dmcb TJBRAMOoR0 2026-12-16  # step 14b.3 trial reel (IG trial 10:30; FB 12-06, TT 12-09; never on IG per Metricool 12-02..12-15)

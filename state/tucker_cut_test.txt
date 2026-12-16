@@ -46,3 +46,5 @@
 2026-12-15	P3121422CAPS/R9tLpgLrhu	standard	ig(trial),tiktok,fb	IG trial 10:30, TT 12:00, FB 22:00
 2026-12-15	P31215125hGd/ZSRyPv14sl	standard	ig(trial),tiktok	IG trial 13:30, TT 15:00
 # 2026-12-15 note: 1 Tucker cut of 5. GEsZ opens on the played JD Vance speech clip (40 weeks vs 60+ weeks of pay), then Nate/Chuck take the study apart (played part well under half). All 4 new projects used the standard prompt; no other qualifying played-clip segment at 45-60s.
+2026-12-16	P3121422CAPS/EzmOPwDANO	standard	fb,tiktok,instagram	FB 10:00, TT 10:00, IG 12:00
+# 2026-12-16 note: no Tucker cut qualified today (EzmO is a host explainer with no played clip; all 4 new projects scored under 85).

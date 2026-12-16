@@ -59,3 +59,8 @@
 2026-12-15	OpusClip P3121422CAPS/DueeZvIl7A	IG Reel 15:00 (+Story 15:05), FB Reel 16:00 (+Story 16:05), TT 20:00 (all three)
 2026-12-15	OpusClip P31215125hGd/ZSRyPv14sl	IG TRIAL 13:30 (no Story), TT 15:00; FB skipped: fb cap
 2026-12-15	OpusClip P3121211xbwx/bXWWE0Rnyv	IG feed Reel 20:30 (+Story 20:35) promoted from trial (12-12 trial 2,489 views); TT 12-12; FB never (6h spacing/cap)
+2026-12-16	OpusClip P3121422CAPS/EzmOPwDANO	FB Reel 10:00 (+Story 10:05), TT 10:00, IG Reel 12:00 (+Story 12:05) (all three)
+2026-12-16	OpusClip P31215125hGd/ZSRyPv14sl	FB Reel 19:30 (+Story 19:35); IG trial + TT 12-15 (now on all three)	backfill
+2026-12-16	OpusClip P3112322Bm90/DedKU118AeoK	IG feed Reel 18:00 (+Story 18:05) promoted from trial (12-13 trial 2,213 views); TT+FB 11-24
+2026-12-16	OpusClip P312131267O3/yOT07Qi21s	IG TRIAL 07:30 (no Story); TT 12-13; FB skipped: topic repeat (12-13 FB card 'Any power you hand Washington goes to whoever wins next')
+2026-12-16	OpusClip P3120602dmcb/TJBRAMOoR0	IG TRIAL 10:30 (no Story); FB 12-06, TT 12-09 (now on all three)

@@ -88,3 +88,5 @@
 2026-12-15	P3121422CAPS/R9tLpgLrhu	B	default	ig(trial),tiktok,fb	IG trial 10:30, TT 12:00, FB 22:00
 2026-12-15	P31215125hGd/ZSRyPv14sl	A	NO LIBERTY UNTIL PEOPLE ACTUALLY WANT IT	ig(trial),tiktok	IG trial 13:30, TT 15:00
 # 2026-12-15 note: alternated in scheduling order (GEsZ, 3roG, DueeZ, R9tL, ZSRy). GEsZ had a 0-5s auto headline, removed before the banner; DueeZ and ZSRy had no overlay; 3roG and R9tL keep their defaults. Homes promotion reuses the 12-12 file (already logged A). Next run starts at B.
+2026-12-16	P3121422CAPS/EzmOPwDANO	B	default	fb,tiktok,instagram	FB 10:00, TT 10:00, IG 12:00
+# 2026-12-16 note: only one new OpusClip clip scheduled (group B, default overlay kept). ZSRy backfill and the DedKU promotion reuse their original files (already logged). Next run starts at A.
