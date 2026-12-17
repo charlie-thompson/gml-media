@@ -90,3 +90,8 @@
 # 2026-12-15 note: alternated in scheduling order (GEsZ, 3roG, DueeZ, R9tL, ZSRy). GEsZ had a 0-5s auto headline, removed before the banner; DueeZ and ZSRy had no overlay; 3roG and R9tL keep their defaults. Homes promotion reuses the 12-12 file (already logged A). Next run starts at B.
 2026-12-16	P3121422CAPS/EzmOPwDANO	B	default	fb,tiktok,instagram	FB 10:00, TT 10:00, IG 12:00
 # 2026-12-16 note: only one new OpusClip clip scheduled (group B, default overlay kept). ZSRy backfill and the DedKU promotion reuse their original files (already logged). Next run starts at A.
+2026-12-17	P3121701BqaM/c8FDXrmMri	A	MEDICARE AND MEDICAID: THE MOST DISASTROUS LAW	fb,tiktok,instagram	FB 10:00, TT 12:00, IG 18:00
+2026-12-17	P3121701BqaM/0h5WxukbJG	B	default	fb,tiktok	FB 12:00, TT 18:00
+2026-12-17	P3121422CAPS/i5axqpalsG	A	OVERSPENDING IS CAUSING THE AFFORDABILITY CRISIS	tiktok,ig(trial)	TT 10:00, IG trial 14:30
+2026-12-17	P3121711wVlk/4PEB4oCcve	B	default	ig(trial),tiktok,fb	IG trial 11:00, TT 16:00, FB 20:00
+# 2026-12-17 note: alternated in scheduling order (c8FD A, 0h5W B, i5ax A, 4PEB B); c8FD and i5ax had no overlays before the banner. Q60u backfill reuses its 11-25 file (not a new entry). Next run starts at A.

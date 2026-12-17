@@ -566,3 +566,9 @@ P31214125REl 1tSMojx9Xo  # 84
 P3111701CWr4 U2llgjwqOf  # on-screen NASA slide (0D b)
 P3111602hWaw 1owHxWyF3m  # host reads a quote ('He says...') (0D b)
 P31122034fSt AnEet6oFef  # host reads a headline (0D b)
+P3121711wYQa xoNdwQjT1s  # dated: Trump's planned Inauguration Day tariffs on Canada/Mexico/China (Nov 2024 announcement)
+P3121711wSN5 fisT8lz0gJ  # dated: Trump's first 100 days lawsuits (2025); also 16s
+P3121711wSN5 OnIXWiw6nW  # 84, DOGE
+P3121711wVlk LGYhxG79tH  # 84
+P3121711wYQa YPQTjfbiWN  # 84
+P3121711wc9F AXfSpYFx3a  # 77

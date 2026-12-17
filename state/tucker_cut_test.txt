@@ -48,3 +48,8 @@
 # 2026-12-15 note: 1 Tucker cut of 5. GEsZ opens on the played JD Vance speech clip (40 weeks vs 60+ weeks of pay), then Nate/Chuck take the study apart (played part well under half). All 4 new projects used the standard prompt; no other qualifying played-clip segment at 45-60s.
 2026-12-16	P3121422CAPS/EzmOPwDANO	standard	fb,tiktok,instagram	FB 10:00, TT 10:00, IG 12:00
 # 2026-12-16 note: no Tucker cut qualified today (EzmO is a host explainer with no played clip; all 4 new projects scored under 85).
+2026-12-17	P3121701BqaM/c8FDXrmMri	standard	fb,tiktok,instagram	FB 10:00, TT 12:00, IG 18:00
+2026-12-17	P3121701BqaM/0h5WxukbJG	standard	fb,tiktok	FB 12:00, TT 18:00
+2026-12-17	P3121422CAPS/i5axqpalsG	standard	tiktok,ig(trial)	TT 10:00, IG trial 14:30
+2026-12-17	P3121711wVlk/4PEB4oCcve	standard	ig(trial),tiktok,fb	IG trial 11:00, TT 16:00, FB 20:00
+# 2026-12-17 note: no Tucker cut qualified (hearted healthcare clips are host discussion with no played clip; new bank projects had no played-clip segment scoring 85+).
