@@ -53,3 +53,6 @@
 2026-12-17	P3121422CAPS/i5axqpalsG	standard	tiktok,ig(trial)	TT 10:00, IG trial 14:30
 2026-12-17	P3121711wVlk/4PEB4oCcve	standard	ig(trial),tiktok,fb	IG trial 11:00, TT 16:00, FB 20:00
 # 2026-12-17 note: no Tucker cut qualified (hearted healthcare clips are host discussion with no played clip; new bank projects had no played-clip segment scoring 85+).
+2026-12-18	P31218120tp2/vF7HouzCOx	standard	fb,tiktok,ig	FB 10:00, TT 16:30, IG 18:00
+2026-12-18	P31218120xy6/jHXBBglgkA	standard	tiktok,ig(trial)	TT 12:00, IG trial 13:00
+# 2026-12-18 note: no Tucker cut qualified (no hearted clips left; the 4 new bank projects are host or guest discussion with no played clip).

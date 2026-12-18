@@ -95,3 +95,6 @@
 2026-12-17	P3121422CAPS/i5axqpalsG	A	OVERSPENDING IS CAUSING THE AFFORDABILITY CRISIS	tiktok,ig(trial)	TT 10:00, IG trial 14:30
 2026-12-17	P3121711wVlk/4PEB4oCcve	B	default	ig(trial),tiktok,fb	IG trial 11:00, TT 16:00, FB 20:00
 # 2026-12-17 note: alternated in scheduling order (c8FD A, 0h5W B, i5ax A, 4PEB B); c8FD and i5ax had no overlays before the banner. Q60u backfill reuses its 11-25 file (not a new entry). Next run starts at A.
+2026-12-18	P31218120tp2/vF7HouzCOx	A	THE PROBLEM IS EVERYONE WHO GOES ALONG	fb,tiktok,ig	FB 10:00, TT 16:30, IG 18:00
+2026-12-18	P31218120xy6/jHXBBglgkA	B	default	tiktok,ig(trial)	TT 12:00, IG trial 13:00
+# 2026-12-18 note: ordered by first post time (vF7H 10:00 A, jHXB 12:00 B); vF7H had no overlay before the banner. 3roG backfill reuses its 12-15 file (logged B then). Next run starts at A.

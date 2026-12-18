@@ -198,3 +198,6 @@ P3121701BqaM 0h5WxukbJG 2026-12-17  # hearted, copay hides the real price (girl 
 P3121422CAPS i5axqpalsG 2026-12-17  # hearted, overspending causes the affordability crisis, trimmed 126s->55s ('fricking' removed), banner A
 P3121711wVlk 4PEB4oCcve 2026-12-17  # bank 975 (dcpzh8lMRzA), taxation immoral / voluntary charity, 85, trimmed 56s->49s (cut auto-hook fragment)
 P3112302eKnJ Q60uDgpG8OwI 2026-12-17  # step 13 backfill: FB Reel 16:00 (TT 11-25, IG 12-14)
+P31218120tp2 vF7HouzCOx 2026-12-18  # bank 577 (oynQjnl4Xqs), don't go along with the lie (Solzhenitsyn), 85, 56s, banner A
+P31218120xy6 jHXBBglgkA 2026-12-18  # bank 435 (48C8yUPylJg), the poor are getting richer too, 86, 56s, IG trial + TT (kept off FB: Rockefeller card same topic)
+P3121422CAPS 3roG4xJhZO 2026-12-18  # step 13 backfill: FB Reel 16:00 (IG trial + TT 12-15)

@@ -73,3 +73,7 @@ P3121711wSN5 2026-12-17  # bank 508 range (oT2GFoQsHmg, self-defense mechanism o
 P3121711wVlk 2026-12-17  # bank 975 range (dcpzh8lMRzA, immoral to take paychecks). Used 4PEB4oCcve (85). Don't resubmit
 P3121711wYQa 2026-12-17  # bank 1085 range (qE71KOABByI, tariffs). 0 eligible (xoNd 92 dated; YPQT 84). Don't resubmit
 P3121711wc9F 2026-12-17  # bank 1034 range (xIGRyuitdmY, rent control). 0 eligible (77, 70, 60). Don't resubmit
+P31218120tp2 2026-12-18  # bank 575-577 range (oynQjnl4Xqs, free speech ep 2023). Used vF7HouzCOx (85). WF3o 99 but 15s; rest 84 and under (WEiTo July 4th tweets dated). Don't resubmit
+P31218120xy6 2026-12-18  # bank 435 range (48C8yUPylJg). Used jHXBBglgkA (86). 7QcN 84; others short/under 85. Don't resubmit
+P312181212zD 2026-12-18  # bank 533 range (35fFn-U9-vo). 0 eligible (75, 70, 60; debt ceiling and bill clips dated). Don't resubmit
+P3121812162I 2026-12-18  # bank 618-619 range (N7Vpyg7ZPco, Tennessee LP guests). 0 used: sxXF 99 and NE9k 85 are LPTN guest talk (no clear Chuck/Nate take), rest under 85. Don't resubmit

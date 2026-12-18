@@ -69,3 +69,6 @@
 2026-12-17	OpusClip P3121422CAPS/i5axqpalsG	TT 10:00, IG TRIAL 14:30 (no Story); FB skipped: topic repeat (12-16 FB card 'Washington spends like it's free')
 2026-12-17	OpusClip P3121711wVlk/4PEB4oCcve	IG TRIAL 11:00 (no Story), TT 16:00, FB Reel 20:00 (+Story 20:05) (all three)
 2026-12-17	OpusClip P3112302eKnJ/Q60uDgpG8OwI	FB Reel 16:00 (+Story 16:05); TT 11-25, IG 12-14 (now on all three)	backfill
+2026-12-18	OpusClip P31218120tp2/vF7HouzCOx	FB Reel 10:00 (+Story 10:05), TT 16:30, IG Reel 18:00 (+Story 18:05) (all three)
+2026-12-18	OpusClip P31218120xy6/jHXBBglgkA	TT 12:00, IG TRIAL 13:00 (no Story); FB skipped: topic repeat (12-18 FB card 'poorest American richer than Rockefeller')
+2026-12-18	OpusClip P3121422CAPS/3roG4xJhZO	FB Reel 16:00 (+Story 16:05); IG trial + TT 12-15 (now on all three)	backfill
