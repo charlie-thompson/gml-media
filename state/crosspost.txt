@@ -72,3 +72,6 @@
 2026-12-18	OpusClip P31218120tp2/vF7HouzCOx	FB Reel 10:00 (+Story 10:05), TT 16:30, IG Reel 18:00 (+Story 18:05) (all three)
 2026-12-18	OpusClip P31218120xy6/jHXBBglgkA	TT 12:00, IG TRIAL 13:00 (no Story); FB skipped: topic repeat (12-18 FB card 'poorest American richer than Rockefeller')
 2026-12-18	OpusClip P3121422CAPS/3roG4xJhZO	FB Reel 16:00 (+Story 16:05); IG trial + TT 12-15 (now on all three)	backfill
+2026-12-19	OpusClip P3121901C2II/UeIC3btkYL	FB Reel 10:00 (+Story 10:05), TT 12:00, IG Reel 18:00 (+Story 18:05) (all three)
+2026-12-19	OpusClip P3121911x9h5/Y5JRKkMmrF	IG TRIAL 13:00 (no Story), FB Reel 17:00 (+Story 17:05), TT 18:00 (all three)
+# 2026-12-19 note: no step-13 backfill eligible (811w, bXWW, yOT07, 0h5W, i5ax, jHXB all still topic repeats on their missing network within 14 days).
