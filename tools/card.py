@@ -30,6 +30,7 @@ def pick_style(quote):
     return STYLES[int(hashlib.md5(quote.encode()).hexdigest(),16)%len(STYLES)]
 def _text_block(d,quote,speaker,top,height,center=False):
     maxw=W-160
+    if speaker and speaker!="unclear": height-=80  # leave room for the speaker label above the footer
     for size in range(84,38,-2):
         f=ImageFont.truetype(F+"InterDisplay-ExtraBold.otf",size)
         lines=wrap(d,quote,f,maxw);lh=int(size*1.22)
