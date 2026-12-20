@@ -82,3 +82,7 @@ P3121911x23S 2026-12-19  # bank 792 range (5SecWzP4mLc). 0 eligible (88 30s, 84,
 P3121911x6fv 2026-12-19  # bank 1225 range (iEFk1b-u6Kg). 0 eligible (90 Epstein 38s, 84, 71, 64). Don't resubmit
 P3121911x9h5 2026-12-19  # bank 1982 range (vFksCi-P_ms). Used Y5JRKkMmrF (87). Rest under 85. Don't resubmit
 P3121911xCHE 2026-12-19  # bank 2024-2026 range (1Qia4nAOlYY, tucker prompt). 0 eligible (ykpl 99 43s profanity; others under 85 or short). Don't resubmit
+P31220122LSU 2026-12-20  # bank 899 range (RdXtZq5_Zz0, persistence). 0 used: 73TsItKehK 87 opens on setup and ends on a bands wind-down; trimmed to the hook and payoff it runs ~37s (under 45). Rest under 85. Don't resubmit
+P31220122OoR 2026-12-20  # bank 960-961 range (kW4ZTDcOA0E, profit motive). Used IEFEyOYn5h (89, trimmed 49s->45.7s). zbjM/qGgR same moment, under 85. Don't resubmit
+P31220122RlK 2026-12-20  # bank 919 range (By9ky5THtAM, private market keeps promises). 0 eligible (BXJU 89 36s, WLyc 84 37s, rest under 85). Don't resubmit
+P31220122Xkv 2026-12-20  # bank 555 range (mQkBgDaeFWk, congress power). Used Pm2GYAfcxZ (93, trimmed 57s->55.9s). tic0 84; rest under 85 or short. Don't resubmit

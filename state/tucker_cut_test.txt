@@ -59,3 +59,6 @@
 2026-12-19	P3121901C2II/UeIC3btkYL	standard	fb,tiktok,ig	FB 10:00, TT 12:00, IG 18:00
 2026-12-19	P3121911x9h5/Y5JRKkMmrF	standard	ig(trial),fb,tiktok	IG trial 13:00, FB 17:00, TT 18:00
 # 2026-12-19 note: no Tucker cut qualified (bank 2024-2026 DoorDash Tucker project gave ykplX2uZNB 99 but 43s and F-word quotes; rest under 85 or under 45s; UeIC and Y5JR are host takes with no played clip).
+2026-12-20	P31220122OoR/IEFEyOYn5h	standard	fb,tiktok,ig	FB 10:00, TT 12:00, IG 18:00
+2026-12-20	P31220122Xkv/Pm2GYAfcxZ	standard	ig(trial),tiktok	IG trial 13:00, TT 18:00
+# 2026-12-20 note: no Tucker cut qualified (all 4 new bank projects are host discussion with no played clip; no hearted clip left).

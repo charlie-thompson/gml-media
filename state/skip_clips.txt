@@ -592,3 +592,9 @@ P3121911x6fv PKziSbZkOJ  # 84
 P3121911xCHE ykplX2uZNB  # 99 but 43s, F-word quotes from the story
 P3121911xCHE yLSqAFJdbn  # 85 but 26s
 P3121911xCHE sSfxqobNPM  # 84
+P31220122LSU 73TsItKehK  # 87, persistence; setup open + wind-down end, only ~37s once trimmed (under 45)
+P31220122LSU c9ZcGtgpK7  # 84
+P31220122OoR zbjMcWW6a5  # 71, same moment as IEFEyOYn5h
+P31220122RlK BXJUmYOsQ9  # 89 but 36s
+P31220122RlK WLycVBLnYe  # 84, 37s
+P31220122Xkv tic0PyFe71  # 84, same moment as Pm2GYAfcxZ

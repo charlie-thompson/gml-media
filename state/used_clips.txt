@@ -203,3 +203,5 @@ P31218120xy6 jHXBBglgkA 2026-12-18  # bank 435 (48C8yUPylJg), the poor are getti
 P3121422CAPS 3roG4xJhZO 2026-12-18  # step 13 backfill: FB Reel 16:00 (IG trial + TT 12-15)
 P3121901C2II UeIC3btkYL 2026-12-19  # Auto Import tuxoV0Ozjfo, hearted, refugees/foreign policy, 94, 57s, banner A
 P3121911x9h5 Y5JRKkMmrF 2026-12-19  # bank 1982 (vFksCi-P_ms), collectivism has one fatal bug, 87, 56s, IG trial + FB + TT
+P31220122OoR IEFEyOYn5h 2026-12-20  # bank 960-961 (kW4ZTDcOA0E), free market fights racism better than government, 89, trimmed 49s->45.7s (cut 'look that's the thing she's getting at' setup), banner A
+P31220122Xkv Pm2GYAfcxZ 2026-12-20  # bank 555 (mQkBgDaeFWk), root cause is the power not stock trading, 93, trimmed 57s->55.9s, IG trial + TT (kept off FB: today's oversight-committees card makes the same point)

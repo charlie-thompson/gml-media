@@ -75,3 +75,6 @@
 2026-12-19	OpusClip P3121901C2II/UeIC3btkYL	FB Reel 10:00 (+Story 10:05), TT 12:00, IG Reel 18:00 (+Story 18:05) (all three)
 2026-12-19	OpusClip P3121911x9h5/Y5JRKkMmrF	IG TRIAL 13:00 (no Story), FB Reel 17:00 (+Story 17:05), TT 18:00 (all three)
 # 2026-12-19 note: no step-13 backfill eligible (811w, bXWW, yOT07, 0h5W, i5ax, jHXB all still topic repeats on their missing network within 14 days).
+2026-12-20	OpusClip P31220122OoR/IEFEyOYn5h	FB Reel 10:00 (+Story 10:05), TT 12:00, IG Reel 18:00 (+Story 18:05) (all three)
+2026-12-20	OpusClip P31220122Xkv/Pm2GYAfcxZ	IG TRIAL 13:00 (no Story), TT 18:00; FB skipped: topic repeat (today 08:30 FB card on oversight committees, same less-power point)
+# 2026-12-20 note: no step-13 backfill eligible (811w, yOT07, i5ax, jHXB still topic repeats on FB within 14 days; 0h5W still a healthcare repeat on IG).

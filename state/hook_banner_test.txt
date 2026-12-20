@@ -101,3 +101,6 @@
 2026-12-19	P3121901C2II/UeIC3btkYL	A	STEP ONE: STOP CREATING SO MANY REFUGEES	fb,tiktok,ig	FB 10:00, TT 12:00, IG 18:00
 2026-12-19	P3121911x9h5/Y5JRKkMmrF	B	default	ig(trial),fb,tiktok	IG trial 13:00, FB 17:00, TT 18:00
 # 2026-12-19 note: alternated in scheduling order (UeIC A, Y5JR B); UeIC had a 0-5s auto headline ('Worried about the people coming to america?'), removed before the banner. Next run starts at A.
+2026-12-20	P31220122OoR/IEFEyOYn5h	A	THE FREE MARKET FIGHTS RACISM BETTER	fb,tiktok,ig	FB 10:00, TT 12:00, IG 18:00
+2026-12-20	P31220122Xkv/Pm2GYAfcxZ	B	default	ig(trial),tiktok	IG trial 13:00, TT 18:00
+# 2026-12-20 note: alternated in scheduling order (IEFE A, Pm2G B); IEFE had no overlays before the banner. Next run starts at A.
