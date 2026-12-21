@@ -86,3 +86,7 @@ P31220122LSU 2026-12-20  # bank 899 range (RdXtZq5_Zz0, persistence). 0 used: 73
 P31220122OoR 2026-12-20  # bank 960-961 range (kW4ZTDcOA0E, profit motive). Used IEFEyOYn5h (89, trimmed 49s->45.7s). zbjM/qGgR same moment, under 85. Don't resubmit
 P31220122RlK 2026-12-20  # bank 919 range (By9ky5THtAM, private market keeps promises). 0 eligible (BXJU 89 36s, WLyc 84 37s, rest under 85). Don't resubmit
 P31220122Xkv 2026-12-20  # bank 555 range (mQkBgDaeFWk, congress power). Used Pm2GYAfcxZ (93, trimmed 57s->55.9s). tic0 84; rest under 85 or short. Don't resubmit
+P31221120Sl5 2026-12-21  # bank 1117 range (3QqGwl4AsmY, Social Security vs investing). Used AFmQLukTZH (92, 53s). Z6QY 84; rest under 85. Don't resubmit
+P31221120VCX 2026-12-21  # bank 1111 range (68kco1JreYY, spending limits). 0 eligible (73, 70, 60). Don't resubmit
+P31221120ZJw 2026-12-21  # bank 1116 range (rWOhozds-lQ, cutting the increase / DOGE). 0 eligible: m70i 90 has the F-word; FJnR 84; VeOq 78 DOGE 37s; rest under 85. Don't resubmit
+P3122022Bop9 2026-12-21  # Auto Import 0M_IFVOpP38 (top 0.1% / $38T inequality). No hearts. Not used: Charlie already scheduled this episode's billionaires/inequality moments for 12-22 and 12-23 himself (topic repeats); best other clips 0EvkmZG24k 92 trickle-down (same topic), TCXr 89 75s (same topic), rest short or under 85

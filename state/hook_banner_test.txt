@@ -104,3 +104,5 @@
 2026-12-20	P31220122OoR/IEFEyOYn5h	A	THE FREE MARKET FIGHTS RACISM BETTER	fb,tiktok,ig	FB 10:00, TT 12:00, IG 18:00
 2026-12-20	P31220122Xkv/Pm2GYAfcxZ	B	default	ig(trial),tiktok	IG trial 13:00, TT 18:00
 # 2026-12-20 note: alternated in scheduling order (IEFE A, Pm2G B); IEFE had no overlays before the banner. Next run starts at A.
+2026-12-21	P31221120Sl5/AFmQLukTZH	A	SOCIAL SECURITY IS ROBBING YOU BLIND	fb,tiktok,ig(trial)	FB 11:00, TT 12:00, IG trial 16:30
+# 2026-12-21 note: one OpusClip clip today (AFmQ, group A; no overlays before the banner). Next run starts at B.
