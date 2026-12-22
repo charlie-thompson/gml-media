@@ -80,3 +80,6 @@
 # 2026-12-20 note: no step-13 backfill eligible (811w, yOT07, i5ax, jHXB still topic repeats on FB within 14 days; 0h5W still a healthcare repeat on IG).
 2026-12-21	OpusClip P31221120Sl5/AFmQLukTZH	FB Reel 11:00 (+Story 11:05), TT 12:00, IG TRIAL 16:30 (no Story) (all three)
 # 2026-12-21 note: no step-13 backfill eligible (same set as 12-20: 811w, yOT07, i5ax, jHXB still topic repeats on FB within 14 days; 0h5W healthcare repeat on IG; FB also at its 4-Reel cap with Charlie's 3 Reels).
+2026-12-22	OpusClip P3122211qGhl/q1Bjscio4I	FB Reel 11:00 (+Story 11:05), TT 12:30, IG Reel 18:00 (+Story 18:05) (all three)
+2026-12-22	OpusClip P3122211qRJz/9TH6ZRPWo9	IG TRIAL 16:30 (no Story), TT 17:30; FB skipped: fb cap (Charlie's 3 Reels + q1Bj)
+# 2026-12-22 note: no step-13 backfill eligible (every clip posted in the last 30 days already reached IG; FB-missing ones are FB topic repeats and FB is at its 4-Reel cap today).
