@@ -83,3 +83,8 @@
 2026-12-22	OpusClip P3122211qGhl/q1Bjscio4I	FB Reel 11:00 (+Story 11:05), TT 12:30, IG Reel 18:00 (+Story 18:05) (all three)
 2026-12-22	OpusClip P3122211qRJz/9TH6ZRPWo9	IG TRIAL 16:30 (no Story), TT 17:30; FB skipped: fb cap (Charlie's 3 Reels + q1Bj)
 # 2026-12-22 note: no step-13 backfill eligible (every clip posted in the last 30 days already reached IG; FB-missing ones are FB topic repeats and FB is at its 4-Reel cap today).
+2026-12-23	OpusClip P3122306Ka7U/066e620bdf	FB Reel 12:00 (+Story 12:05), TT 10:30, IG Reel 18:00 (+Story 18:05) (all three)
+2026-12-23	OpusClip P3122211qLZk/7ZeTRV9iUC	IG TRIAL 10:30 (no Story), FB Reel 16:00 (+Story 16:05), TT 18:00 (all three)
+2026-12-23	OpusClip P31223125aY2/mcdFCqGT4U	IG TRIAL 16:00 (no Story), TT 20:00; FB skipped: fb cap (Charlie's 2 Reels + 066e + 7ZeT) and tariff topic repeat (12-21 FB card)
+2026-12-23	OpusClip P31220122Xkv/Pm2GYAfcxZ	IG feed Reel 20:30 (+Story 20:35) promoted from trial (12-20 trial 2,051 views); TT 12-20; FB never (topic repeat 12-20)
+# 2026-12-23 note: no step-13 backfill: FB at its 4-Reel cap (Charlie's 08:00/14:00 + 2 new); every clip from the last 30 days already reached IG and TikTok.

@@ -94,3 +94,7 @@ P3122211qGhl 2026-12-22  # bank 699 range (bweSIDMFXXE, immigration without welf
 P3122211qLZk 2026-12-22  # bank 621 range (dFSrukP6NDg, Netflix/Blockbuster monopoly). 0 eligible (gKtp 88 but 34s, FwYm 84). Don't resubmit
 P3122211qRJz 2026-12-22  # bank 640 range (3j6cOTcsE-0, nobody thinks like libertarians). Used 9TH6ZRPWo9 (91). rV42 84; rest under 85. Don't resubmit
 P3122211sE2y 2026-12-22  # bank 1385 range (pXvi8VDoATY, leftist podcast money). 0 eligible (qXXw 87 25s Trump SS claims; 1yUD 84). Don't resubmit
+P31223125aY2 2026-12-23  # bank 565 range (IfRYVQnSdKo, tariffs). Used mcdFCqGT4U (91). ss6N 84; rest under 85. Don't resubmit
+P31223125e8p 2026-12-23  # bank 602 range (gmo_8fCfdHg, Hollywood capitalist villain). vHdOnKWIbR 89 skipped (first 15s repeat later in the clip, speaker unclear); rest under 85. Don't resubmit
+P31223125i6A 2026-12-23  # bank 776 range (Jqt559Mpcd4, FDR second bill of rights). Still QUEUED at end of run; check its clips next run. Don't resubmit
+P31223125oMg 2026-12-23  # bank 1017 range (Ugp1N2Bs32c, safety -> gulag). 0 usable: AUVz 88 dated (2024 election), kM1A 71. Don't resubmit

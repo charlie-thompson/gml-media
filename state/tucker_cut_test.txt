@@ -67,3 +67,7 @@
 2026-12-22	P3122211qGhl/q1Bjscio4I	standard	fb,tiktok,ig	FB 11:00, TT 12:30, IG 18:00
 2026-12-22	P3122211qRJz/9TH6ZRPWo9	standard	ig(trial),tiktok	IG trial 16:30, TT 17:30
 # 2026-12-22 note: no Tucker cut qualified (the 4 new bank projects are host discussion with no played clip; no usable hearted clips).
+2026-12-23	P3122306Ka7U/066e620bdf	standard	fb,tiktok,ig	FB 12:00, TT 10:30, IG 18:00
+2026-12-23	P3122211qLZk/7ZeTRV9iUC	standard	ig(trial),fb,tiktok	IG trial 10:30, FB 16:00, TT 18:00
+2026-12-23	P31223125aY2/mcdFCqGT4U	standard	ig(trial),tiktok	IG trial 16:00, TT 20:00
+# 2026-12-23 note: no Tucker cut qualified (no usable clip with a played clip plus host reaction; new bank projects are host discussion).

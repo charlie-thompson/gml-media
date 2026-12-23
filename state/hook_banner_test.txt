@@ -109,3 +109,7 @@
 2026-12-22	P3122211qGhl/q1Bjscio4I	B	default	fb,tiktok,ig	FB 11:00, TT 12:30, IG 18:00
 2026-12-22	P3122211qRJz/9TH6ZRPWo9	A	ALMOST NO ONE THINKS LIKE LIBERTARIANS DO	ig(trial),tiktok	IG trial 16:30, TT 17:30
 # 2026-12-22 note: started at B as the 12-21 note said (q1Bj B, 9TH6 A; 9TH6 had no overlays before the banner). Next run starts at B.
+2026-12-23	P3122306Ka7U/066e620bdf	B	default	fb,tiktok,ig	FB 12:00, TT 10:30, IG 18:00
+2026-12-23	P3122211qLZk/7ZeTRV9iUC	A	THE "MONOPOLY" WAS DEAD TWO YEARS LATER	ig(trial),fb,tiktok	IG trial 10:30, FB 16:00, TT 18:00
+2026-12-23	P31223125aY2/mcdFCqGT4U	B	default	ig(trial),tiktok	IG trial 16:00, TT 20:00
+# 2026-12-23 note: started at B as the 12-22 note said (066e B, 7ZeT A, mcdF B). Next run starts at A.
