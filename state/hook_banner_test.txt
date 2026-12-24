@@ -113,3 +113,6 @@
 2026-12-23	P3122211qLZk/7ZeTRV9iUC	A	THE "MONOPOLY" WAS DEAD TWO YEARS LATER	ig(trial),fb,tiktok	IG trial 10:30, FB 16:00, TT 18:00
 2026-12-23	P31223125aY2/mcdFCqGT4U	B	default	ig(trial),tiktok	IG trial 16:00, TT 20:00
 # 2026-12-23 note: started at B as the 12-22 note said (066e B, 7ZeT A, mcdF B). Next run starts at A.
+2026-12-24	P31224122HdV/D7xh6R5PqB	A	YOU CAN FIRE A COMPANY. NOT A PARTY.	fb,tiktok,ig(trial)	FB 11:00, TT 10:30, IG trial 16:30
+2026-12-24	P31224122Dvu/QtOoA5wJja	B	default	fb,tiktok,ig(trial)	FB 16:00, TT 18:00, IG trial 19:00
+# 2026-12-24 note: started at A as the 12-23 note said (D7xh A, QtOo B; D7xh had no overlays before the banner). Next run starts at A.
