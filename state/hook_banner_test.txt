@@ -116,3 +116,5 @@
 2026-12-24	P31224122HdV/D7xh6R5PqB	A	YOU CAN FIRE A COMPANY. NOT A PARTY.	fb,tiktok,ig(trial)	FB 11:00, TT 10:30, IG trial 16:30
 2026-12-24	P31224122Dvu/QtOoA5wJja	B	default	fb,tiktok,ig(trial)	FB 16:00, TT 18:00, IG trial 19:00
 # 2026-12-24 note: started at A as the 12-23 note said (D7xh A, QtOo B; D7xh had no overlays before the banner). Next run starts at A.
+2026-12-25	P31225122WZk/aPN93HKeH2	A	YOU DON'T UNRIG THE GAME WITH MORE GOVERNMENT	tiktok,ig(trial)	TT 10:00, IG trial 15:00
+# 2026-12-25 note: started at A as the 12-24 note said (aPN9 had no overlays before the banner). Next run starts at B.
