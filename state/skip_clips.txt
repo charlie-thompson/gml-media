@@ -632,3 +632,9 @@ P3122211sE2y qXXwQJ0ImM  # 2026-12-25 25s, too short (also Trump/Haley campaign 
 P31225122SlK iM1tCFDYjE  # 2026-12-25 30s, too short (94)
 P31225122hZC l6Y8HXQREq  # 2026-12-25 opens on 30s of LP setup, guest speaker; self-ownership line too late (99)
 P31225122hZC 7IHBbVNMON  # 2026-12-25 guest on LP caucus platform, niche (85)
+P31226124cAE XUb00Wysat  # 2026-12-26 84 (Intel stake / gov ownership)
+P31226124f48 xiANVU2eSF  # 2026-12-26 85 but 22s
+P31226124f48 Dbuk3r90Vu  # 2026-12-26 84 (AI companies + federal rules)
+P31226124iJI zkFmFrBPXS  # 2026-12-26 dated: El-Sayed as Michigan Senate candidate ahead of the Lions season opener (also 42s)
+P31226124iJI pfrdXayZwM  # 2026-12-26 84 (corporate tax incidence)
+P31226124n4f q8pwim1vTV  # 2026-12-26 70 (college tuition)

@@ -76,3 +76,5 @@
 # 2026-12-24 note: no Tucker cut qualified (fresh Auto Import and new bank projects are host discussion with no played clip).
 2026-12-25	P31225122WZk/aPN93HKeH2	standard	tiktok,ig(trial)	TT 10:00, IG trial 15:00
 # 2026-12-25 note: no Tucker cut qualified (all 4 new bank projects are host discussion with no played clip; 811w opens on a played quote but is a topic repeat).
+2026-12-26	P31226124cAE/Ob9S4JVudM	standard	fb,tiktok,ig(trial)	FB 10:00, TT 12:00, IG trial 15:00
+# 2026-12-26 note: no Tucker cut qualified (all 4 new bank projects are host discussion with no played clip).
