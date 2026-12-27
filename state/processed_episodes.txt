@@ -103,3 +103,7 @@ P31224122Dvu 2026-12-24  # bank 900 range (X5gWGe8670I, AI and jobs). Used QtOoA
 P31224122HdV 2026-12-24  # bank 667 range (2LA6LxLBXOQ, two-party duopoly). Used D7xh6R5PqB (85). 4H58 84; rest under 85. Don't resubmit
 P31224122ONY 2026-12-24  # bank 427 range (CIqdWEwgNG0, Monroe Doctrine). 0 eligible (HhsJ 89 but 26s; yj6y 84 war powers/Venezuela). Don't resubmit
 P31224122Rlu 2026-12-24  # bank 467 range (gzYo9yEq2LA, government terrible at goals / USAID). 0 eligible (mB9X 86 but 16s; Mo0X 84). Don't resubmit
+P31227123Ryu 2026-12-27  # bank 1024 range (doPlrKkbyvI, front-loaded mortgage interest). 0 eligible (SrVy 92 but 29s; tmDf 84; rest under 85). Don't resubmit
+P31227123Ucn 2026-12-27  # bank 944 range (axF99_6adAY, drug prices 'elsewhere is America'). 0 eligible (scores 60-71). Don't resubmit
+P31227123YQ6 2026-12-27  # bank 941 range (4bGAdzT5DCE, climate -> bigger government). Used PP6nr20O9p (89). yEcO 84; rest under 85. Don't resubmit
+P31227123beX 2026-12-27  # bank 1038 range (ak7tu-9t6po, 99% quit / persistence). Used FtvlYXPmPd (86). gDWQ 84 24s; rest under 85. Don't resubmit

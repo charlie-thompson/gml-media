@@ -218,3 +218,5 @@ P3122211qRJz 9TH6ZRPWo9 2026-12-24  # step 13e backfill: FB Reel 13:30 + Story (
 P31225122WZk aPN93HKeH2 2026-12-25  # bank 591 (q7NcYaliXeA, AOC 60 Minutes): you don't un-rig the game with more government power, 85, 57s, banner A; TT 10:00 + IG trial 15:00; FB topic repeat
 P31226124cAE Ob9S4JVudM 2026-12-26  # bank 931 (zb5jNrRwAFc), Chuck: trading a principle for a short-term win gets used against you, 91, 51s, banner B; FB Reel 10:00 + TT 12:00 + IG trial 15:00
 P3122211qRJz 9TH6ZRPWo9 2026-12-26  # step 14d PROMOTED: IG feed Reel 12:00 + Story (12-22 trial 2,438 views)
+P31227123YQ6 PP6nr20O9p 2026-12-27  # bank 941 (4bGAdzT5DCE), Nate: climate doomsday timeline -> more government, "there's another name for that: fraud", 89, 50s, banner A; FB Reel 10:00 + TT 12:00 + IG trial 15:00
+P31227123beX FtvlYXPmPd 2026-12-27  # bank 1038 (ak7tu-9t6po), hosts on persistence: every day you decide to keep going, 86, 56s, banner B default; FB Reel 16:00 + TT 18:00 + IG trial 19:00
