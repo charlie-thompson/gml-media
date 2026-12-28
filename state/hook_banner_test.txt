@@ -123,3 +123,4 @@
 2026-12-27	P31227123YQ6/PP6nr20O9p	A	SCARE YOU, THEN TAKE YOUR MONEY? THAT'S FRAUD	fb,tiktok,ig(trial)	FB 10:00, TT 12:00, IG trial 15:00
 2026-12-27	P31227123beX/FtvlYXPmPd	B	default	fb,tiktok,ig(trial)	FB 16:00, TT 18:00, IG trial 19:00
 # 2026-12-27 note: started at A as the 12-26 note said (PP6n had no overlays before the banner). Next run starts at A.
+# 2026-12-28 note: no OpusClip clips scheduled. Next run starts at A.

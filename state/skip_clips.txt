@@ -642,3 +642,7 @@ P31227123Ryu SrVy3vNjU3  # 2026-12-27 92 but 29s (mortgage math; also points at 
 P31227123Ryu tmDfiRKXy6  # 2026-12-27 84 (25% rule home affordability)
 P31227123YQ6 yEcOE6IZ2L  # 2026-12-27 84 (climate fear, same moment as PP6n)
 P31227123beX gDWQTHvYcm  # 2026-12-27 84 but 24s
+P31228121tqA dTfHgXasXz  # 2026-12-28 87 but 44s (under 45s), long silences, opens on a mocked politician line
+P31228121tqA F6wpdTqgTv  # 2026-12-28 84
+P312281223Du XVLytaZ8OH  # 2026-12-28 70, police shooting (shootings rule)
+P312281223Du MsLMcJrbUy  # 2026-12-28 60, crime/race
