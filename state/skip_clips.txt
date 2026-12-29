@@ -646,3 +646,16 @@ P31228121tqA dTfHgXasXz  # 2026-12-28 87 but 44s (under 45s), long silences, ope
 P31228121tqA F6wpdTqgTv  # 2026-12-28 84
 P312281223Du XVLytaZ8OH  # 2026-12-28 70, police shooting (shootings rule)
 P312281223Du MsLMcJrbUy  # 2026-12-28 60, crime/race
+P31229129Dd7 OpAuQBLOTU  # 2026-12-29 75 (corporate taxes / bigger wall)
+P31229129Dd7 otX9DFPj1Z  # 2026-12-29 70 (imports)
+P31229129Dd7 x49mgZKx1E  # 2026-12-29 60
+P31229129ILQ fXLbsX3rn1  # 2026-12-29 84 (cheap trucks, also FB topic repeat 12-23)
+P31229129ILQ 9pOUqNtbR3  # 2026-12-29 14s
+P31229129ILQ eUQqOS5u54  # 2026-12-29 69, show promo/sponsor read
+P31229129Lmz FrC8ea2yhX  # 2026-12-29 86 but 24s
+P31229129Lmz kKzU6WxTMz  # 2026-12-29 84 (interest = cost of risk)
+P31229129Lmz vZfHEtx9s8  # 2026-12-29 71, 42s
+P31229129Lmz PGNek20NuB  # 2026-12-29 60, 23s
+P31229129OUn fngAFv11sk  # 2026-12-29 84, 19s
+P31229129OUn 5VryWnQGMd  # 2026-12-29 dated: USAID moved under State with Rubio in charge (Feb 2025 news); also 71, 26s
+P31229129OUn ZtkCmg47QY  # 2026-12-29 67, 29s

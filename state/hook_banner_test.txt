@@ -124,3 +124,6 @@
 2026-12-27	P31227123beX/FtvlYXPmPd	B	default	fb,tiktok,ig(trial)	FB 16:00, TT 18:00, IG trial 19:00
 # 2026-12-27 note: started at A as the 12-26 note said (PP6n had no overlays before the banner). Next run starts at A.
 # 2026-12-28 note: no OpusClip clips scheduled. Next run starts at A.
+2026-12-29	P31229129ILQ/ytL8QX2AOf	A	YOUR IDEAS AREN'T JUST BETTER. THEY'RE MORAL.	tiktok,fb,ig(trial)	TT 10:00, FB 16:00, IG trial 19:00
+2026-12-29	P31229129OUn/Xnluf3BaVA	B	default	fb,ig,tiktok	FB 10:00, IG 13:00, TT 18:00
+# 2026-12-29 note: started at A as the 12-28 note said (ytL8 had no overlays before the banner). Next run starts at A.

@@ -111,3 +111,7 @@ P31228121tqA 2026-12-28  # bank 328 range (DeUSDtFMImA, housing: cut regulations
 P312281220Qe 2026-12-28  # bank 690 range (loEgU_Afsjk, free speech protects every other right). 0 eligible (top 72). Don't resubmit
 P312281223Du 2026-12-28  # bank 995 range (yQ4VLdZrNSQ, character not skin color). 0 eligible (top 78; others about a police shooting). Don't resubmit
 P312281226l8 2026-12-28  # bank 1057 range (5FjMtJXyn4s, payday loan fees vs APR). 0 eligible (top 79). Don't resubmit
+P31229129Dd7 2026-12-29  # bank 321 range (BEwg6yNc6vA, cut regs/taxes and you'd need a bigger wall). 0 eligible (top 75). Don't resubmit
+P31229129ILQ 2026-12-29  # bank 374 range (OQqc3tyYPew, free markets the only moral way). Used ytL8QX2AOf (88). fXLb 84; rest under 85 or short. Don't resubmit
+P31229129Lmz 2026-12-29  # bank 1026 range (ZtRaVgxnqUA, interest is the cost of money). 0 eligible (FrC8 86 but 24s; kKzU 84). Don't resubmit
+P31229129OUn 2026-12-29  # bank 439 range (QXzAS-gApqs, revolutions must come from the people). Used Xnluf3BaVA (92). Rest short/dated. Don't resubmit
