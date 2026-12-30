@@ -127,3 +127,5 @@
 2026-12-29	P31229129ILQ/ytL8QX2AOf	A	YOUR IDEAS AREN'T JUST BETTER. THEY'RE MORAL.	tiktok,fb,ig(trial)	TT 10:00, FB 16:00, IG trial 19:00
 2026-12-29	P31229129OUn/Xnluf3BaVA	B	default	fb,ig,tiktok	FB 10:00, IG 13:00, TT 18:00
 # 2026-12-29 note: started at A as the 12-28 note said (ytL8 had no overlays before the banner). Next run starts at A.
+2026-12-30	P3122922Bflb/syoz2ToRZz	A	YOU NEED A PERMISSION SLIP TO CHARGE LESS	tiktok,ig,fb	TT 10:00, IG 11:00, FB 12:00
+# 2026-12-30 note: started at A as the 12-29 note said (syoz had one default overlay, removed before the banner). Next run starts at B.

@@ -106,3 +106,5 @@
 2026-12-29	OpusClip P31229129OUn/Xnluf3BaVA	FB Reel 10:00 (+Story 10:05), IG feed Reel 13:00 (+Story 13:05), TT 18:00 (all three)
 2026-12-29	OpusClip P31229129ILQ/ytL8QX2AOf	TT 10:00, FB Reel 16:00 (+Story 16:05), IG TRIAL 19:00 (no Story) (all three)
 # 2026-12-29 note: no step-13e backfill. Same FB-missing topic repeats as 12-25 (recheck after 01-03); every 30-day clip already on TikTok.
+2026-12-30	OpusClip P3122922Bflb/syoz2ToRZz	TT 10:00, IG feed Reel 11:00 (+Story 11:05), FB Reel 12:00 (+Story 12:05) (all three)
+# 2026-12-30 note: no step-13e backfill. Same FB-missing topic repeats as 12-25 (recheck after 01-03); every 30-day clip already on TikTok.

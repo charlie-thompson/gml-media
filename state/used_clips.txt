@@ -222,3 +222,4 @@ P31227123YQ6 PP6nr20O9p 2026-12-27  # bank 941 (4bGAdzT5DCE), Nate: climate doom
 P31227123beX FtvlYXPmPd 2026-12-27  # bank 1038 (ak7tu-9t6po), hosts on persistence: every day you decide to keep going, 86, 56s, banner B default; FB Reel 16:00 + TT 18:00 + IG trial 19:00
 P31229129OUn Xnluf3BaVA 2026-12-29  # bank 439 (QXzAS-gApqs), US intervention abroad: can't trust government to run the world, revolutions must come from the people, 92, 53s, banner B default; FB Reel 10:00 + IG Reel 13:00 + TT 18:00
 P31229129ILQ ytL8QX2AOf 2026-12-29  # bank 374 (OQqc3tyYPew), free-market ideas aren't just better, they're the only moral way (Milei), 88, 45s, banner A; TT 10:00 + FB Reel 16:00 + IG trial 19:00
+P3122922Bflb syoz2ToRZz 2026-12-30  # fresh Auto Import 12-29 (5hw8POPeYDA, CON laws): a cheaper imaging clinic needs a permission slip and the incumbents get a say, 99, 54s, banner A; TT 10:00 + IG Reel 11:00 + FB Reel 12:00
