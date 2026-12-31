@@ -120,3 +120,7 @@ P31230122Ia6 2026-12-30  # bank 147 range (IFExZLzL4fs, assume government fails)
 P31230122QWq 2026-12-30  # bank 250 range (BjZcYnCXtHI, ordering guns online). 0 eligible (fBfX 92 but 21s and a played ballot ad; X4XZ 84 44s). Don't resubmit
 P31230122VG5 2026-12-30  # bank 281 range (hTCKk4dayl4, work for food water shelter). 0 eligible (BjkR 85 45s weak opener + 'god darn'; HnfE 84). Don't resubmit
 P31230122Zr8 2026-12-30  # bank 743 range (626ZvnBJDEM, profit caps kill incentive). 0 eligible (aBLb 86 but 37s; PLUX 84). Don't resubmit
+P3123111ulJN 2026-12-31  # bank 152 range (CAzc5Jby5aE, birth rate vs family benefits). 0 eligible (2iSv 93 but host reads an on-screen quote, 0D-b, plus 'wrong people to have kids'; OCg4 84 32s). Don't resubmit
+P3123111uqUU 2026-12-31  # bank 423-424 range (9T0ZXzaQMGc, Cubans/socialism, news van). 0 eligible (Db9l 86 dated '$38 trillion in debt'; 5eBm 84). Don't resubmit
+P3123111ut5X 2026-12-31  # bank 229-230 range (esEJId9QKMg, manufacturing/steel). Used UCJSsQcH1Y (85). ME9I 99 skipped 0D-b (reads steel tonnage numbers off screen). Don't resubmit
+P3123111uxq5 2026-12-31  # bank 212 range (FcK7Ax5spIA, populist messaging). 0 eligible (Z9hg 88 opens on setup 'Because I remember when'). Don't resubmit

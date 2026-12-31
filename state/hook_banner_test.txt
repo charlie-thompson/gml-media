@@ -129,3 +129,5 @@
 # 2026-12-29 note: started at A as the 12-28 note said (ytL8 had no overlays before the banner). Next run starts at A.
 2026-12-30	P3122922Bflb/syoz2ToRZz	A	YOU NEED A PERMISSION SLIP TO CHARGE LESS	tiktok,ig,fb	TT 10:00, IG 11:00, FB 12:00
 # 2026-12-30 note: started at A as the 12-29 note said (syoz had one default overlay, removed before the banner). Next run starts at B.
+2026-12-31	P3123111ut5X/UCJSsQcH1Y	B	default	tiktok,ig(trial),fb	TT 10:00, IG trial 11:00, FB 13:00
+# 2026-12-31 note: started at B as the 12-30 note said. Next run starts at A.

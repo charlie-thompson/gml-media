@@ -87,3 +87,5 @@
 # 2026-12-29 note: no Tucker cut qualified (all 4 new bank ranges are host discussion with no played clip).
 2026-12-30	P3122922Bflb/syoz2ToRZz	standard	tiktok,ig,fb	TT 10:00, IG 11:00, FB 12:00
 # 2026-12-30 note: no Tucker cut qualified. Bank 250 range (Tucker prompt) gave a 21s ballot-ad clip and a 44s silencer clip under 85; bank 743 range (Tucker prompt) gave nothing 85+ at 45s or longer.
+2026-12-31	P3123111ut5X/UCJSsQcH1Y	standard	tiktok,ig(trial),fb	TT 10:00, IG trial 11:00, FB 13:00
+# 2026-12-31 note: no Tucker cut qualified (all 4 new bank ranges are host discussion with no played clip).
