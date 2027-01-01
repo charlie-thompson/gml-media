@@ -665,3 +665,5 @@ P31230122Ia6 BtYd5nItDe  # 2026-12-30 dated: Iran blockade before the midterms; 
 P31230122VG5 BjkR1Jxmqv  # 2026-12-30 85 45s but opens mid-word ('this r- this room'), 'god darn'
 P31230122QWq fBfXiq4EMw  # 2026-12-30 92 but 21s, mostly a played ballot ad
 P3123111uqUU Db9lt6upfo  # dated: '$38 trillion in debt' figure out of date (2026-12-31)
+P4010111w4rT Ce1CDvuGmG  # 2027-01-01 90 but 43s (under 45)
+P4010111w1UT MColUKKABO  # 2027-01-01 84; dated: Strait of Hormuz tanker news
