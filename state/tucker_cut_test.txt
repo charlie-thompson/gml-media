@@ -92,3 +92,5 @@
 2027-01-01	P4010111w1UT/Vn1oTtx6Tt	standard	fb,tiktok,ig(trial)	FB 10:00, TT 12:00, IG trial 15:00
 2027-01-01	P4010111w8Uf/enjT838jWm	standard	ig,fb,tiktok	IG 12:00, FB 17:00, TT 18:00
 # 2027-01-01 note: no Tucker cut qualified (all 4 new bank ranges are host discussion with no played clip).
+2027-01-02	P4010211uf7X/Mx24REYuza	standard	fb,tiktok,ig(trial)	FB 10:00, TT 12:00, IG trial 15:00
+# 2027-01-02 note: no Tucker cut qualified (bank 538 PBD react project gave no played-clip segment over 45s / 85).

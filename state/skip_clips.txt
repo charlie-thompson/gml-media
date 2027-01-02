@@ -667,3 +667,6 @@ P31230122QWq fBfXiq4EMw  # 2026-12-30 92 but 21s, mostly a played ballot ad
 P3123111uqUU Db9lt6upfo  # dated: '$38 trillion in debt' figure out of date (2026-12-31)
 P4010111w4rT Ce1CDvuGmG  # 2027-01-01 90 but 43s (under 45)
 P4010111w1UT MColUKKABO  # 2027-01-01 84; dated: Strait of Hormuz tanker news
+P4010211uj42 yYJtYVFExJ  # 2027-01-02 88 but opens reading a tax-share chart (0D-b); heart it if the layout shows the chart
+P4010211uqzt XE6Qdkhamk  # 2027-01-02 73; dated: Feb 2026 SCOTUS IEEPA tariff case
+P4010211uqzt XmjalMqLpT  # 2027-01-02 70; dated: Feb 2026 SCOTUS IEEPA tariff case

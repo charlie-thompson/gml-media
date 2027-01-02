@@ -134,3 +134,5 @@
 2027-01-01	P4010111w1UT/Vn1oTtx6Tt	A	YOUR GAS TAX BEATS THE COMPANY'S PROFIT	fb,tiktok,ig(trial)	FB 10:00, TT 12:00, IG trial 15:00
 2027-01-01	P4010111w8Uf/enjT838jWm	B	default	ig,fb,tiktok	IG 12:00, FB 17:00, TT 18:00
 # 2027-01-01 note: started at A as the 12-31 note said (Vn1o had no overlays before the banner). Next run starts at A.
+2027-01-02	P4010211uf7X/Mx24REYuza	B	default	fb,tiktok,ig(trial)	FB 10:00, TT 12:00, IG trial 15:00
+# 2027-01-02 note: Mx24 was due group A but add_text_overlay was refused (sectionTimeline outside project source range), so it posted as B. Next run starts at A.
